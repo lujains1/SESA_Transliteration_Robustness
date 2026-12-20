@@ -1,0 +1,203 @@
+﻿Unique English span,Proposed Arabic script,Occurrences,Manual validation,Corrected Arabic-script,Reviewer notes,Source example sentence,Normalized lookup key,normalized_review_status,final_arabic_script,approval_source
+meeting,ميتينق,13,Needs correction,ميتنق,,اليوم عندي meeting مع ال team عشان نرتب ال project .,meeting,needs correction,ميتنق,workbook correction
+mall,مول,7,Correct,,,أكيد ، خلينا نروح على mall بعد الشغل .,mall,correct,مول,accepted proposal
+Today,توداي,6,Correct,,,Today كان عندي شغل كثير وبعد it was really exhausting .,today,correct,توداي,accepted proposal
+Yesterday,يسترداي,6,Correct,,,"Yesterday , رحت المول with my friends and شفت فيلم جديد .",yesterday,correct,يسترداي,accepted proposal
+groceries,قروسريز,5,Correct,,,أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,groceries,correct,قروسريز,accepted proposal
+busy,بيزي,4,Correct,,,اليوم كان جداً busy وما لحقت أسوي كل شيء .,busy,correct,بيزي,accepted proposal
+tired,تايرد,4,Correct,,,أنا اليوم مره tired ، ما نمت كويس البارحة .,tired,correct,تايرد,accepted proposal
+excited,إكسايتد,3,Correct,,,أنا مرّة excited لأنه عندي interview بكرة .,excited,correct,إكسايتد,accepted proposal
+hungry,هنقري,3,Correct,,,أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,hungry,correct,هنقري,accepted proposal
+later,ليتر,3,Correct,,,أنا اليوم عندي meeting الساعة ٣ ، فلا تنس تتواصل معي later .,later,correct,ليتر,accepted proposal
+new shoes,نيو شوز,3,Correct,,,أمس كنت في مول ال Kingdom Center واشتريت new shoes .,new shoes,correct,نيو شوز,accepted proposal
+project,بروجيكت,3,Needs correction,بروجكت,,اليوم عندي meeting مع ال team عشان نرتب ال project .,project,needs correction,بروجكت,workbook correction
+some new clothes,سم نيو كلوذز,3,Correct,,,"Yesterday , رحت للمول واشتريت some new clothes .",some new clothes,correct,سم نيو كلوذز,accepted proposal
+after work,آفتر وورك,2,Correct,,,أكيد ، عندي اجتماع مهم after work .,after work,correct,آفتر وورك,accepted proposal
+honestly,أونستلي,2,Correct,,,أمس شفت فيلم جديد ، وكان honestly من أحلى الأفلام اللي شفتها .,honestly,correct,أونستلي,accepted proposal
+later today,ليتر توداي,2,Correct,,,راح أروح المول later today بس ياليت ما يكون زحمة .,later today,correct,ليتر توداي,accepted proposal
+so,سو,2,Correct,,,"أنا بروح السوق later , so خلي بالك .",so,correct,سو,accepted proposal
+the mall,ذا مول,2,Correct,,,أمس كنت في the mall وساعدتني الموظفة هناك .,the mall,correct,ذا مول,accepted proposal
+to the market,تو ذا ماركت,2,Correct,,,أنا رحت to the market و شتريت شوية groceries .,to the market,correct,تو ذا ماركت,accepted proposal
+today because,توداي بيكوز,2,Correct,,,أنا مرة تعبانه today because ما نمت كويس last night .,today because,correct,توداي بيكوز,accepted proposal
+weekend,ويكند,2,Correct,,,أنا دايمًا أحب أروح لل malls في ال weekend .,weekend,correct,ويكند,accepted proposal
+work,وورك,2,Correct,,,أنا رايح للكافي عشان أعمل شوية work وأستمتع بالقهوة .,work,correct,وورك,accepted proposal
+a new outfit,أ نيو آوتفت,1,Correct,,,ليش ما نروح للمول ونشتري a new outfit ؟,a new outfit,correct,أ نيو آوتفت,accepted proposal
+a new phone,أ نيو فون,1,Correct,,,اليوم رحنا للمول وشترينا a new phone .,a new phone,correct,أ نيو فون,accepted proposal
+a nice jacket,أ نايس جاكيت,1,Correct,,,"أنا كنت in the mall , ولقيت a nice jacket .",a nice jacket,correct,أ نايس جاكيت,accepted proposal
+a really busy schedule,أ ريلي بيزي سكيجول,1,Needs correction,أ ريلي بيزي سكجول,,اليوم أنا عندي a really busy schedule .,a really busy schedule,needs correction,أ ريلي بيزي سكجول,workbook correction
+a really nice dress,أ ريلي نايس دريس,1,Correct,,,أمس كنت في المول وشفت a really nice dress !,a really nice dress,correct,أ ريلي نايس دريس,accepted proposal
+after I finish,آفتر آي فنيش,1,Needs correction,آفتر آي فينش,,أنا اليوم هروح المول after I finish الشغل .,after i finish,needs correction,آفتر آي فينش,workbook correction
+after I finish my homework,آفتر آي فنيش ماي هوموورك,1,Needs correction,آفتر آي فينش ماي هوموورك,,"أكيد , after I finish my homework , راح أطلع مع الشباب .",after i finish my homework,needs correction,آفتر آي فينش ماي هوموورك,workbook correction
+air,إير,1,Correct,,,لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,air,correct,إير,accepted proposal
+amazing,أميزنق,1,Correct,,,أكيد كانت رحلة amazing ما أنساها !,amazing,correct,أميزنق,accepted proposal
+and bought some groceries,أند بوت سم قروسريز,1,Correct,,,I went to the سوبر ماركت أمس and bought some groceries .,and bought some groceries,correct,أند بوت سم قروسريز,accepted proposal
+and I finished the project ahead of time,أند آي فنيشت ذا بروجيكت أهيد أوف تايم,1,Needs correction,أند آي فينيشد ذا بروجكت أهيد أوف تايم,Consistency revision: بروجيكت → بروجكت,اليوم كنت في المكتب and I finished the project ahead of time .,and i finished the project ahead of time,needs correction,أند آي فينيشد ذا بروجكت أهيد أوف تايم,workbook correction
+and I found an amazing deal on shoes,أند آي فاوند أن أميزنق ديل أون شوز,1,Correct,,,كنت أتسوق في المول and I found an amazing deal on shoes .,and i found an amazing deal on shoes,correct,أند آي فاوند أن أميزنق ديل أون شوز,accepted proposal
+and I found the best deal on electronics,أند آي فاوند ذا بيست ديل أون إلكترونكس,1,Correct,,,أمس رحت للسوق and I found the best deal on electronics .,and i found the best deal on electronics,correct,أند آي فاوند ذا بيست ديل أون إلكترونكس,accepted proposal
+and I ordered,أند آي أوردرد,1,Correct,,,أمس كنت في المطعم and I ordered كبسة .,and i ordered,correct,أند آي أوردرد,accepted proposal
+and I really enjoyed the meal,أند آي ريلي إنجويد ذا ميل,1,Correct,,,أنا كنت في المطعم and I really enjoyed the meal .,and i really enjoyed the meal,correct,أند آي ريلي إنجويد ذا ميل,accepted proposal
+and I suddenly realized I forgot my keys,أند آي سدنلي ريالايرزد آي فورقات ماي كيز,1,Needs correction,أند آي سدنلي ريلايزد آي فورقات ماي كيز,,كنت جالس في الكافيه and I suddenly realized I forgot my keys .,and i suddenly realized i forgot my keys,needs correction,أند آي سدنلي ريلايزد آي فورقات ماي كيز,workbook correction
+and it's super fast,أند إتس سوبر فاست,1,Correct,,,اليوم آبديت شغلي على اللابتوب الجديد حقاي ، and it's super fast !,and it's super fast,correct,أند إتس سوبر فاست,accepted proposal
+and now I can relax,أند ناو آي كان ريلاكس,1,Correct,,,خلصت الشغل and now I can relax .,and now i can relax,correct,أند ناو آي كان ريلاكس,accepted proposal
+and then I rushed to work,أند ذن آي راشت تو وورك,1,Needs correction,أند ذن آي راشد تو وورك,,اليوم صحيت متأخر and then I rushed to work .,and then i rushed to work,needs correction,أند ذن آي راشد تو وورك,workbook correction
+and watch the new movie,أند واتش ذا نيو موفي,1,Correct,,,I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,and watch the new movie,correct,أند واتش ذا نيو موفي,accepted proposal
+and we had a fantastic time,أند وي هاد أ فانتاستك تايم,1,Correct,,,أمس رحنا للبحر and we had a fantastic time .,and we had a fantastic time,correct,أند وي هاد أ فانتاستك تايم,accepted proposal
+at,آت,1,Correct,,,ممكن نتقابل بكره at 5 PM ؟,at,correct,آت,accepted proposal
+at the beach with my family,آت ذا بيتش ويذ ماي فاميلي,1,Needs correction,آت ذا بيتش وذ ماي فاميلي,,اليوم قضيت وقت رائع at the beach with my family .,at the beach with my family,needs correction,آت ذا بيتش وذ ماي فاميلي,workbook correction
+at the end of the day everything worked out fine,آت ذي إند أوف ذا داي إفريثنق ووركت آوت فاين,1,Needs correction,آت ذي إند أوف ذا داي إفريثنق ووركد آوت فاين,,اليوم كنت مشغول بشغلي ولكن at the end of the day everything worked out fine .,at the end of the day everything worked out fine,needs correction,آت ذي إند أوف ذا داي إفريثنق ووركد آوت فاين,workbook correction
+because I have to finish the project,بيكوز آي هاف تو فنيش ذا بروجيكت,1,Needs correction,بيكوز آي هاف تو فينش ذا بروجكت,Consistency revision: بروجيكت → بروجكت,أنا اليوم مشغول كثير because I have to finish the project .,because i have to finish the project,needs correction,بيكوز آي هاف تو فينش ذا بروجكت,workbook correction
+because I need to buy some groceries,بيكوز آي نيد تو باي سم قروسريز,1,Correct,,,أنا رايحة للسوق because I need to buy some groceries .,because i need to buy some groceries,correct,بيكوز آي نيد تو باي سم قروسريز,accepted proposal
+because I need to buy some groceries for dinner,بيكوز آي نيد تو باي سم قروسريز فور دينر,1,Correct,,,أنا رايح للمول because I need to buy some groceries for dinner اليوم .,because i need to buy some groceries for dinner,correct,بيكوز آي نيد تو باي سم قروسريز فور دينر,accepted proposal
+because I need to get a new laptop,بيكوز آي نيد تو قيت أ نيو لابتوب,1,Correct,,,رح أروح للمول بعد الظهر because I need to get a new laptop .,because i need to get a new laptop,correct,بيكوز آي نيد تو قيت أ نيو لابتوب,accepted proposal
+because I stayed up late studying,بيكوز آي ستيد أب ليت ستدينق,1,Correct,,,أنا تعبان اليوم because I stayed up late studying .,because i stayed up late studying,correct,بيكوز آي ستيد أب ليت ستدينق,accepted proposal
+because I was thinking about the presentation today,بيكوز آي واز ثنكنق أباوت ذا بريزنتيشن توداي,1,Correct,,,أمس ما قدرت أنام because I was thinking about the presentation today.,because i was thinking about the presentation today,correct,بيكوز آي واز ثنكنق أباوت ذا بريزنتيشن توداي,accepted proposal
+because I'm not feeling well,بيكوز آيم نوت فيلنق ويل,1,Correct,,,ما أقدر أروح للدوام اليوم because I'm not feeling well .,because i'm not feeling well,correct,بيكوز آيم نوت فيلنق ويل,accepted proposal
+because it's closed,بيكوز إتس كلوزد,1,Correct,,,ما تقدر تروح السوق اليوم because it's closed .,because it's closed,correct,بيكوز إتس كلوزد,accepted proposal
+because we need some groceries,بيكوز وي نيد سم قروسريز,1,Correct,,,الحين لازم أروح للبقالة because we need some groceries .,because we need some groceries,correct,بيكوز وي نيد سم قروسريز,accepted proposal
+because we're out of groceries,بيكوز وير آوت أوف قروسريز,1,Correct,,,لازم نروح للسوبرماركت اليوم because we're out of groceries .,because we're out of groceries,correct,بيكوز وير آوت أوف قروسريز,accepted proposal
+break,بريك,1,Correct,,,أمس كنا في المول ، وأخذنا break في ستاربكس .,break,correct,بريك,accepted proposal
+burger,برقر,1,Correct,,,"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",burger,correct,برقر,accepted proposal
+but I had too much work to finish,بت آي هاد تو ماتش وورك تو فنيش,1,Needs correction,بت آي هاد تو ماتش وورك تو فينش,,"اليوم كان نفسي أروح للبحر , but I had too much work to finish .",but i had too much work to finish,needs correction,بت آي هاد تو ماتش وورك تو فينش,workbook correction
+but I still enjoyed my day,بت آي ستل إنجويد ماي داي,1,Correct,,,كنت في الرياض اليوم وكان الجو حار جداً ، but I still enjoyed my day .,but i still enjoyed my day,correct,بت آي ستل إنجويد ماي داي,accepted proposal
+but I'll try to finish early,بت آيل تراي تو فنيش إيرلي,1,Needs correction,بت آيل تراي تو فينش إيرلي,,"اليوم عندي شغل كثير , but I'll try to finish early .",but i'll try to finish early,needs correction,بت آيل تراي تو فينش إيرلي,workbook correction
+coffee,كوفي,1,Correct,,,خلينا نروح للمول بعدين نأخذ coffee .,coffee,correct,كوفي,accepted proposal
+concert,كونسرت,1,Correct,,,يا جماعة ، وين تبغون تروحون بعد ال concert ؟,concert,correct,كونسرت,accepted proposal
+corniche,كورنيش,1,Correct,,,اليوم رايح أعمل jogging في ال corniche .,corniche,correct,كورنيش,accepted proposal
+crowded,كراودد,1,Correct,,,والله السوق اليوم كان crowded مرة .,crowded,correct,كراودد,accepted proposal
+dinner,دينر,1,Correct,,,خليّنا نروح المول بعدين نتعشى dinner .,dinner,correct,دينر,accepted proposal
+during winter,ديورينق وينتر,1,Correct,,,أنا أحب visiting my friends في الرياض during winter .,during winter,correct,ديورينق وينتر,accepted proposal
+energy,إنرجي,1,Correct,,,أنا اليوم مره tired وما عندي energy أسوي شي .,energy,correct,إنرجي,accepted proposal
+enjoy the weather today,إنجوي ذا ويذر توداي,1,Correct,,,"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",enjoy the weather today,correct,إنجوي ذا ويذر توداي,accepted proposal
+enjoyed,إنجويد,1,Correct,,,أتمنى انك enjoyed عطلتك في جدة !,enjoyed,correct,إنجويد,accepted proposal
+errands,إيرندز,1,Correct,,,اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,errands,correct,إيرندز,accepted proposal
+everything went smoothly,إفريثنق وينت سموذلي,1,Correct,,,كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,everything went smoothly,correct,إفريثنق وينت سموذلي,accepted proposal
+finish this project on time,فنيش ذس بروجيكت أون تايم,1,Needs correction,فينش ذس بروجكت أون تايم,Consistency revision: بروجيكت → بروجكت,أكيد ، خليني أستخدم اللابتوب علشان finish this project on time .,finish this project on time,needs correction,فينش ذس بروجكت أون تايم,workbook correction
+flight,فلايت,1,Correct,,,أنا حجزت flight للسعودية بكرة .,flight,correct,فلايت,accepted proposal
+fun,فن,1,Correct,,,النادي اليوم كان fun لدرجة ما توقعت .,fun,correct,فن,accepted proposal
+gadgets,قادجتس,1,Correct,,,أمس رحت للسوق وجبت بعض gadgets جديدة .,gadgets,correct,قادجتس,accepted proposal
+great,قريت,1,Correct,,,اليوم كان فيه meeting في المكتب وكل شيء كان great !,great,correct,قريت,accepted proposal
+gym,جيم,1,Correct,,,اليوم كنت مشغول جداً ، بعدين قررت أروح ال gym وأتمرن .,gym,correct,جيم,accepted proposal
+he was buying a new phone,هي واز باينق أ نيو فون,1,Correct,,,أمس كنت في المول وشفت أخوي ، he was buying a new phone .,he was buying a new phone,correct,هي واز باينق أ نيو فون,accepted proposal
+help,هيلب,1,Correct,,,شكراً على ال help اللي قدمتوه في ال project .,help,correct,هيلب,accepted proposal
+hot,هوت,1,Correct,,,اليوم الجو كان مره hot ، ما قدرت أتحمل .,hot,correct,هوت,accepted proposal
+I bumped into an old friend from college,آي بامبت إنتو أن أولد فريند فروم كولج,1,Correct,,,كنت أتمشى في الشارع وفجأة I bumped into an old friend from college .,i bumped into an old friend from college,correct,آي بامبت إنتو أن أولد فريند فروم كولج,accepted proposal
+I can't believe,آي كانت بليف,1,Correct,,,I can't believe إنه الجو صار حلو جدا اليوم !,i can't believe,correct,آي كانت بليف,accepted proposal
+I can't wait,آي كانت ويت,1,Correct,,,I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,i can't wait,correct,آي كانت ويت,accepted proposal
+I feel overwhelmed,آي فيل أوفرويلمد,1,Correct,,,حياناً I feel overwhelmed مرّة .,i feel overwhelmed,correct,آي فيل أوفرويلمد,accepted proposal
+I forgot my keys,آي فورقات ماي كيز,1,Correct,,,كالعادة ، I forgot my keys في البيت !,i forgot my keys,correct,آي فورقات ماي كيز,accepted proposal
+I found the perfect dress for the party,آي فاوند ذا بيرفكت دريس فور ذا بارتي,1,Correct,,,لما رحت المول ، I found the perfect dress for the party .,i found the perfect dress for the party,correct,آي فاوند ذا بيرفكت دريس فور ذا بارتي,accepted proposal
+I got really distracted by a phone call,آي قوت ريلي دستراكتد باي أ فون كول,1,Correct,,,اليوم كنت بدرس في المكتب بس I got really distracted by a phone call .,i got really distracted by a phone call,correct,آي قوت ريلي دستراكتد باي أ فون كول,accepted proposal
+I had the best coffee in town with my friends,آي هاد ذا بيست كوفي إن تاون ويذ ماي فريندز,1,Needs correction,آي هاد ذا بيست كوفي إن تاون وذ ماي فريندز,,اليوم الصبح I had the best coffee in town with my friends في الكافيه الجديد .,i had the best coffee in town with my friends,needs correction,آي هاد ذا بيست كوفي إن تاون وذ ماي فريندز,workbook correction
+I have a lot of work,آي هاف أ لوت أوف وورك,1,Correct,,,أنا اليوم I have a lot of work بس ما أعرف كيف حخلصه .,i have a lot of work,correct,آي هاف أ لوت أوف وورك,accepted proposal
+I just need a break,آي جست نيد أ بريك,1,Correct,,,أنا مره تعبت ، I just need a break .,i just need a break,correct,آي جست نيد أ بريك,accepted proposal
+I made it on time,آي ميد إت أون تايم,1,Correct,,,أنا كنت بالزحمة today but الحمد لله I made it on time .,i made it on time,correct,آي ميد إت أون تايم,accepted proposal
+I plan to go to the beach,آي بلان تو قو تو ذا بيتش,1,Correct,,,الويكند هذا I plan to go to the beach مع أصحابي .,i plan to go to the beach,correct,آي بلان تو قو تو ذا بيتش,accepted proposal
+I really enjoyed,آي ريلي إنجويد,1,Correct,,,ترى I really enjoyed الرحلة اللي سويناها الأسبوع الماضي .,i really enjoyed,correct,آي ريلي إنجويد,accepted proposal
+I went to the,آي وينت تو ذا,1,Correct,,,I went to the سوبر ماركت أمس and bought some groceries .,i went to the,correct,آي وينت تو ذا,accepted proposal
+I went to the mall,آي وينت تو ذا مول,1,Correct,,,أمس I went to the mall واشتريت some new clothes عشان العيد .,i went to the mall,correct,آي وينت تو ذا مول,accepted proposal
+I went to the store,آي وينت تو ذا ستور,1,Correct,,,أنا اليوم I went to the store عشان أشتري بعض الأغراض للبيت .,i went to the store,correct,آي وينت تو ذا ستور,accepted proposal
+I'll meet you,آيل ميت يو,1,Correct,,,أكيد ، I'll meet you بعد الصلاة .,i'll meet you,correct,آيل ميت يو,accepted proposal
+I'm going to the mall,آيم قوينق تو ذا مول,1,Correct,,,اليوم I'm going to the mall عشان أشتري كم شغلة .,i'm going to the mall,correct,آيم قوينق تو ذا مول,accepted proposal
+in Riyadh,إن رياض,1,Correct,,,أكيد ، أنا حجزت فندق in Riyadh لثلاثة أيام .,in riyadh,correct,إن رياض,accepted proposal
+in the mall,إن ذا مول,1,Correct,,,"أنا كنت in the mall , ولقيت a nice jacket .",in the mall,correct,إن ذا مول,accepted proposal
+interesting,إنترستنق,1,Correct,,,اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,interesting,correct,إنترستنق,accepted proposal
+interview,إنترفيو,1,Correct,,,أنا مرّة excited لأنه عندي interview بكرة .,interview,correct,إنترفيو,accepted proposal
+it was amazing,إت واز أميزنق,1,Correct,,,"شفت الفيلم الجديد أمس , وكان it was amazing !",it was amazing,correct,إت واز أميزنق,accepted proposal
+it was really crowded,إت واز ريلي كراودد,1,Correct,,,"You know لما رحت للسوق today , it was really crowded .",it was really crowded,correct,إت واز ريلي كراودد,accepted proposal
+it was really exhausting,إت واز ريلي إقزوستنق,1,Correct,,,Today كان عندي شغل كثير وبعد it was really exhausting .,it was really exhausting,correct,إت واز ريلي إقزوستنق,accepted proposal
+it's really stylish,إتس ريلي ستايلش,1,Correct,,,"حلو هذا الفستان , it's really stylish !",it's really stylish,correct,إتس ريلي ستايلش,accepted proposal
+it's too spicy for me,إتس تو سبايسي فور مي,1,Correct,,,أنا ما أحب this kind of food لأنه it's too spicy for me .,it's too spicy for me,correct,إتس تو سبايسي فور مي,accepted proposal
+I’ll finish the project by tomorrow,آيل فنيش ذا بروجيكت باي تومورو,1,Needs correction,آيل فينش ذا بروجكت باي تومورو,Consistency revision: بروجيكت → بروجكت,"أكيد ، I’ll finish the project by tomorrow , إن شاء الله .",i’ll finish the project by tomorrow,needs correction,آيل فينش ذا بروجكت باي تومورو,workbook correction
+I’m so hungry,آيم سو هنقري,1,Correct,,,"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",i’m so hungry,correct,آيم سو هنقري,accepted proposal
+jogging,جوقنق,1,Correct,,,اليوم رايح أعمل jogging في ال corniche .,jogging,correct,جوقنق,accepted proposal
+Kingdom Center,كينقدوم سنتر,1,Correct,,,أمس كنت في مول ال Kingdom Center واشتريت new shoes .,kingdom center,correct,كينقدوم سنتر,accepted proposal
+laptop,لابتوب,1,Correct,,,صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,laptop,correct,لابتوب,accepted proposal
+last night,لاست نايت,1,Correct,,,أنا مرة تعبانه today because ما نمت كويس last night .,last night,correct,لاست نايت,accepted proposal
+let's go to the park after lunch,لتس قو تو ذا بارك آفتر لانش,1,Correct,,,والله الجو اليوم جميل ، let's go to the park after lunch .,let's go to the park after lunch,correct,لتس قو تو ذا بارك آفتر لانش,accepted proposal
+let's go to the park later,لتس قو تو ذا بارك ليتر,1,Correct,,,اليوم الجو جميل ، let's go to the park later .,let's go to the park later,correct,لتس قو تو ذا بارك ليتر,accepted proposal
+let’s meet up at the café,لتس ميت أب آت ذا كافيه,1,Correct,,,يا جماعة ، let’s meet up at the café بالليل .,let’s meet up at the café,correct,لتس ميت أب آت ذا كافيه,accepted proposal
+long and exhausting,لونق أند إقزوستنق,1,Correct,,,اليوم الميتينغ كان long and exhausting .,long and exhausting,correct,لونق أند إقزوستنق,accepted proposal
+make sure to visit the new cultural district,ميك شور تو فيزت ذا نيو كالتشرال ديستركت,1,Correct,,,"إذا رحت للرياض , make sure to visit the new cultural district .",make sure to visit the new cultural district,correct,ميك شور تو فيزت ذا نيو كالتشرال ديستركت,accepted proposal
+malls,مولز,1,Correct,,,أنا دايمًا أحب أروح لل malls في ال weekend .,malls,correct,مولز,accepted proposal
+meeting was really productive,ميتينق واز ريلي برودكتف,1,Needs correction,ميتنق واز ريلي برودكتف,Consistency revision: ميتينق → ميتنق,اليوم meeting was really productive والحمد لله .,meeting was really productive,needs correction,ميتنق واز ريلي برودكتف,workbook correction
+meeting with my manager,ميتينق ويذ ماي مانجر,1,Needs correction,ميتنق وذ ماي مانجر,Consistency revision: ميتينق → ميتنق; ويذ → وذ,أنا اليوم عندي meeting with my manager في المكتب .,meeting with my manager,needs correction,ميتنق وذ ماي مانجر,workbook correction
+movies,موفيز,1,Correct,,,أنا أحب أشوف movies في السينما .,movies,correct,موفيز,accepted proposal
+my friends,ماي فريندز,1,Correct,,,اليوم في المول ، شفت my friends وانبسطنا كثير .,my friends,correct,ماي فريندز,accepted proposal
+my keys missing,ماي كيز ميسنق,1,Correct,,,وصلت البيت ولقيت my keys missing !,my keys missing,correct,ماي كيز ميسنق,accepted proposal
+my schedule because it's getting too hectic,ماي سكيجول بيكوز إتس قتنق تو هكتك,1,Needs correction,ماي سكجول بيكوز إتس قتنق تو هكتك,Consistency revision: سكيجول → سكجول,بصراحة ، أنا محتاج أغير my schedule because it's getting too hectic .,my schedule because it's getting too hectic,needs correction,ماي سكجول بيكوز إتس قتنق تو هكتك,workbook correction
+my weekend,ماي ويكند,1,Correct,,,الصراحة my weekend كان جداً ممتع !,my weekend,correct,ماي ويكند,accepted proposal
+next week,نكست ويك,1,Correct,,,ترى next week عندنا meeting مع الفريق .,next week,correct,نكست ويك,accepted proposal
+nice,نايس,1,Correct,,,جوّ الرياض هالأيام nice جداً !,nice,correct,نايس,accepted proposal
+office,أوفيس,1,Correct,,,اليوم عندي meeting مع الفريق في ال office .,office,correct,أوفيس,accepted proposal
+on my computer,أون ماي كمبيوتر,1,Correct,,,أنا اليوم كنت بشتغل on my computer وخلصت الشغل بسرعة .,on my computer,correct,أون ماي كمبيوتر,accepted proposal
+ourselves for the rain later,آورسلفز فور ذا رين ليتر,1,Correct,,,"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",ourselves for the rain later,correct,آورسلفز فور ذا رين ليتر,accepted proposal
+parking,باركنق,1,Correct,,,رحت السوق بس ما لقيت parking قريب .,parking,correct,باركنق,accepted proposal
+PM,بي إم,1,Correct,,,ممكن نتقابل بكره at 5 PM ؟,pm,correct,بي إم,accepted proposal
+presentation,بريزنتيشن,1,Correct,,,اليوم عندي presentation بخصوص المشروع الجديد .,presentation,correct,بريزنتيشن,accepted proposal
+productive,برودكتف,1,Correct,,,اليوم كانت meeting مرة productive .,productive,correct,برودكتف,accepted proposal
+really impressed with the project,ريلي إمبريست ويذ ذا بروجيكت,1,Needs correction,ريلي إمبريسد وذ ذا بروجكت,Consistency revision: بروجيكت → بروجكت,حضرت الاجتماع وكان المدير really impressed with the project .,really impressed with the project,needs correction,ريلي إمبريسد وذ ذا بروجكت,workbook correction
+really interesting,ريلي إنترستنق,1,Correct,,,وافقت على العرض لأنه really interesting وما قدرت أرفض .,really interesting,correct,ريلي إنترستنق,accepted proposal
+recommended that,ريكومندد ذات,1,Correct,,,أكيد ، أنا recommended that المطعم اللي رحنا له أمس .,recommended that,correct,ريكومندد ذات,accepted proposal
+relax,ريلاكس,1,Correct,,,خلصت الشغل وابغى relax شوي .,relax,correct,ريلاكس,accepted proposal
+restart,ريستارت,1,Correct,,,صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,restart,correct,ريستارت,accepted proposal
+right now,رايت ناو,1,Correct,,,ما عندي وقت right now بس ممكن نكمل بكرة ؟,right now,correct,رايت ناو,accepted proposal
+sale,سيل,1,Correct,,,أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,sale,correct,سيل,accepted proposal
+shopping,شوبنق,1,Correct,,,أكيد ، خلينا نروح لل mall بعدين نسوي shopping .,shopping,correct,شوبنق,accepted proposal
+shopping mall,شوبنق مول,1,Correct,,,اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,shopping mall,correct,شوبنق مول,accepted proposal
+so beautiful and peaceful,سو بيوتفل أند بيسفل,1,Needs correction,سو بيوتفل أند بيسفول,,"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",so beautiful and peaceful,needs correction,سو بيوتفل أند بيسفول,workbook correction
+so hectic,سو هكتك,1,Correct,,,اليوم كان so hectic ، ما قدرت أسوي أي شي !,so hectic,correct,سو هكتك,accepted proposal
+so I decided to stay indoors,سو آي ديسايدد تو ستي إندورز,1,Correct,,,اليوم الصباح كان الجو حار ، so I decided to stay indoors .,so i decided to stay indoors,correct,سو آي ديسايدد تو ستي إندورز,accepted proposal
+so I decided to stay indoors and watch a movie,سو آي ديسايدد تو ستي إندورز أند واتش أ موفي,1,Correct,,,"اليوم الجو مره حار , so I decided to stay indoors and watch a movie .",so i decided to stay indoors and watch a movie,correct,سو آي ديسايدد تو ستي إندورز أند واتش أ موفي,accepted proposal
+so stressful,سو سترسفل,1,Correct,,,ذا الأسبوع كان so stressful ، ما نمت كويس .,so stressful,correct,سو سترسفل,accepted proposal
+so tiring,سو تايرنق,1,Correct,,,والله اليوم كان so tiring ما قدرت أسوي أي شي .,so tiring,correct,سو تايرنق,accepted proposal
+some groceries and then,سم قروسريز أند ذن,1,Correct,,,روحت the store عشان أشتري some groceries and then رجعت البيت .,some groceries and then,correct,سم قروسريز أند ذن,accepted proposal
+some new stuff,سم نيو ستف,1,Correct,,,أنا رايح to the mall with my friends عشان نشتري some new stuff .,some new stuff,correct,سم نيو ستف,accepted proposal
+Starbucks,ستاربكس,1,Correct,,,أمس كنت في mall وجبت قهوة من Starbucks .,starbucks,correct,ستاربكس,accepted proposal
+steakhouse,ستيك هاوس,1,Correct,,,أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,steakhouse,correct,ستيك هاوس,accepted proposal
+super busy,سوبر بيزي,1,Correct,,,والله اليوم كان super busy وما لحقت أسوي شي !,super busy,correct,سوبر بيزي,accepted proposal
+task,تاسك,1,Correct,,,أكيد أنا حأنهي ال task ده اليوم .,task,correct,تاسك,accepted proposal
+tasks,تاسكس,1,Correct,,,اليوم كنت جداً busy وما قدرت أخلص كل ال tasks اللي عندي .,tasks,correct,تاسكس,accepted proposal
+team,تيم,1,Correct,,,اليوم عندي meeting مع ال team عشان نرتب ال project .,team,correct,تيم,accepted proposal
+tech issues,تك إيشوز,1,Correct,,,اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,tech issues,correct,تك إيشوز,accepted proposal
+the coffee shop,ذا كوفي شوب,1,Correct,,,أنا اليوم عندي meeting مع أصدقائي في the coffee shop الساعة ستة .,the coffee shop,correct,ذا كوفي شوب,accepted proposal
+the meeting was really productive,ذا ميتينق واز ريلي برودكتف,1,Needs correction,ذا ميتنق واز ريلي برودكتف,Consistency revision: ميتينق → ميتنق,بصراحة ، the meeting was really productive اليوم .,the meeting was really productive,needs correction,ذا ميتنق واز ريلي برودكتف,workbook correction
+the store,ذا ستور,1,Correct,,,روحت the store عشان أشتري some groceries and then رجعت البيت .,the store,correct,ذا ستور,accepted proposal
+the store was out of stock,ذا ستور واز آوت أوف ستوك,1,Correct,,,كنت أبحث عن كتاب بس للأسف the store was out of stock .,the store was out of stock,correct,ذا ستور واز آوت أوف ستوك,accepted proposal
+there,ذير,1,Correct,,,أنا كنت رحت to the market بس ما حصلت اللي أبغاه there .,there,correct,ذير,accepted proposal
+this jacket,ذس جاكيت,1,Correct,,,أنا بشتري this jacket لأنه مره حلو .,this jacket,correct,ذس جاكيت,accepted proposal
+this kind of food,ذس كايند أوف فود,1,Correct,,,أنا ما أحب this kind of food لأنه it's too spicy for me .,this kind of food,correct,ذس كايند أوف فود,accepted proposal
+this movie is really amazing,ذس موفي إز ريلي أميزنق,1,Correct,,,أنا أعتقد this movie is really amazing وما كنت أتوقع انه هيكون كذا .,this movie is really amazing,correct,ذس موفي إز ريلي أميزنق,accepted proposal
+ticket,تكت,1,Needs correction,تيكت,,لا تنسى تحجز ال ticket حق السفر بكرة .,ticket,needs correction,تيكت,workbook correction
+to explore new places around the,تو إكسبلور نيو بليسز أراوند ذا,1,Correct,,,أنا أحب to explore new places around the المدينة .,to explore new places around the,correct,تو إكسبلور نيو بليسز أراوند ذا,accepted proposal
+to go to the beach,تو قو تو ذا بيتش,1,Correct,,,أنا أحب to go to the beach كل عطلة نهاية الأسبوع .,to go to the beach,correct,تو قو تو ذا بيتش,accepted proposal
+to my friend,تو ماي فريند,1,Correct,,,أنا حكيت to my friend إننا بنروح mall اليوم .,to my friend,correct,تو ماي فريند,accepted proposal
+to spend time with my family,تو سبيند تايم ويذ ماي فاميلي,1,Needs correction,تو سبيند تايم وذ ماي فاميلي,,أنا أحب to spend time with my family في نهاية الأسبوع .,to spend time with my family,needs correction,تو سبيند تايم وذ ماي فاميلي,workbook correction
+to the mall,تو ذا مول,1,Correct,,,خلينا نروح to the mall عشان نبغى نشتري بعض الأشياء الجديدة .,to the mall,correct,تو ذا مول,accepted proposal
+to the mall with my friends,تو ذا مول ويذ ماي فريندز,1,Needs correction,تو ذا مول وذ ماي فريندز,,أنا رايح to the mall with my friends عشان نشتري some new stuff .,to the mall with my friends,needs correction,تو ذا مول وذ ماي فريندز,workbook correction
+to the new restaurant,تو ذا نيو ريستورانت,1,Correct,,,أبغى أروح to the new restaurant اللي فتح قريب من بيتي .,to the new restaurant,correct,تو ذا نيو ريستورانت,accepted proposal
+to the supermarket,تو ذا سوبرماركت,1,Correct,,,أنا اليوم رحت to the supermarket لأنه كان لازم أشتري بعض groceries .,to the supermarket,correct,تو ذا سوبرماركت,accepted proposal
+to the supermarket because we need,تو ذا سوبرماركت بيكوز وي نيد,1,Correct,,,أنا رايح to the supermarket because we need شوية حاجات .,to the supermarket because we need,correct,تو ذا سوبرماركت بيكوز وي نيد,accepted proposal
+today because my car broke down,توداي بيكوز ماي كار بروك داون,1,Correct,,,أنا ما أقدر أروح للدوام today because my car broke down .,today because my car broke down,correct,توداي بيكوز ماي كار بروك داون,accepted proposal
+today but,توداي بت,1,Correct,,,أنا كنت بالزحمة today but الحمد لله I made it on time .,today but,correct,توداي بت,accepted proposal
+today so,توداي سو,1,Correct,,,أنا تعبان today so ما أقدر أطلع معاكم .,today so,correct,توداي سو,accepted proposal
+today so I can relax,توداي سو آي كان ريلاكس,1,Correct,,,سويت كل واجباتي today so I can relax مساءً .,today so i can relax,correct,توداي سو آي كان ريلاكس,accepted proposal
+too friendly and welcoming,تو فريندلي أند ويلكمنق,1,Correct,,,"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",too friendly and welcoming,correct,تو فريندلي أند ويلكمنق,accepted proposal
+traffic,ترافيك,1,Correct,,,ترى ال traffic اليوم كان فظيع ، تأخرت على meeting بسببها .,traffic,correct,ترافيك,accepted proposal
+traffic today,ترافيك توداي,1,Correct,,,أنا ماراح أروح لل meeting بسبب ال traffic today .,traffic today,correct,ترافيك توداي,accepted proposal
+very hot,فيري هوت,1,Correct,,,اليوم الجو كان very hot لدرجة إني ما قدرت أطلع من البيت .,very hot,correct,فيري هوت,accepted proposal
+very supportive,فيري سبورتف,1,Correct,,,يعني بصراحة كانوا very supportive في المشروع الجديد .,very supportive,correct,فيري سبورتف,accepted proposal
+visiting my friends,فيزتنق ماي فريندز,1,Correct,,,أنا أحب visiting my friends في الرياض during winter .,visiting my friends,correct,فيزتنق ماي فريندز,accepted proposal
+wait for dinner,ويت فور دينر,1,Correct,,,أنا مرة hungry وما أقدر wait for dinner .,wait for dinner,correct,ويت فور دينر,accepted proposal
+we're planning,وير بلاننق,1,Correct,,,الويكند الجاي we're planning نروح للبحر .,we're planning,correct,وير بلاننق,accepted proposal
+went to the market,وينت تو ذا ماركت,1,Correct,,,أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,went to the market,correct,وينت تو ذا ماركت,accepted proposal
+When are you coming back,وين آر يو كمنق باك,1,Needs correction,ون آر يو كمنق باك,,مشتاق لك والله ! When are you coming back ?,when are you coming back,needs correction,ون آر يو كمنق باك,workbook correction
+when I found a beautiful flower,وين آي فاوند أ بيوتفل فلاور,1,Needs correction,ون آي فاوند أ بيوتفل فلاور,,كنت أمشي في الحديقة when I found a beautiful flower .,when i found a beautiful flower,needs correction,ون آي فاوند أ بيوتفل فلاور,workbook correction
+Wi-Fi off,واي فاي أوف,1,Correct,,,رجعت البيت ولقيت ال Wi-Fi off ، إيش السالفة ؟,wi-fi off,correct,واي فاي أوف,accepted proposal
+window,ويندو,1,Correct,,,لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,window,correct,ويندو,accepted proposal
+with my friends and,ويذ ماي فريندز أند,1,Needs correction,وذ ماي فريندز أند,,"Yesterday , رحت المول with my friends and شفت فيلم جديد .",with my friends and,needs correction,وذ ماي فريندز أند,workbook correction
+with my friends tonight,ويذ ماي فريندز تونايت,1,Needs correction,وذ ماي فريندز تونايت,,أنا ناوي أطلع with my friends tonight .,with my friends tonight,needs correction,وذ ماي فريندز تونايت,workbook correction
+with the management team,ويذ ذا مانجمنت تيم,1,Needs correction,وذ ذا مانجمنت تيم,,كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,with the management team,needs correction,وذ ذا مانجمنت تيم,workbook correction
+workout,وورك آوت,1,Correct,,,أنا اليوم قررت أسوي workout في البيت .,workout,correct,وورك آوت,accepted proposal
+yesterday about the project,يسترداي أباوت ذا بروجيكت,1,Needs correction,يسترداي أباوت ذا بروجكت,Consistency revision: بروجيكت → بروجكت,أنا كنت بتكلم مع صديقي yesterday about the project .,yesterday about the project,needs correction,يسترداي أباوت ذا بروجكت,workbook correction
+You coming too,يو كمنق تو,1,Correct,,,أكيد أنا رايح الويكند إن شاء الله جده . You coming too ?,you coming too,correct,يو كمنق تو,accepted proposal
+You know,يو نو,1,Correct,,,"You know لما رحت للسوق today , it was really crowded .",you know,correct,يو نو,accepted proposal

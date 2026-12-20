@@ -1,0 +1,4 @@
+Model,Metric,Estimate,CI lower,CI upper,Unit
+XLM-T minus CAMeLBERT-DA,Accuracy Drop Difference,16.5,7.500000000000014,25.0,pp
+XLM-T minus CAMeLBERT-DA,Macro-F1 Drop Difference,12.866901674772215,3.3725976788511445,22.228634773218754,pp
+XLM-T minus CAMeLBERT-DA,Prediction Flip Rate Difference,-1.5000000000000036,-9.5,6.4999999999999964,pp

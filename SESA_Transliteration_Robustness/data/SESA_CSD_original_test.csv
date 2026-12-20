@@ -1,0 +1,201 @@
+﻿sample_id,Data,Sentiment
+1,I can't believe إنه الجو صار حلو جدا اليوم !,Positive
+2,I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,Neutral
+3,I went to the سوبر ماركت أمس and bought some groceries .,Neutral
+4,"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",Neutral
+5,Today كان عندي شغل كثير وبعد it was really exhausting .,Negative
+6,"Yesterday , رحت المول with my friends and شفت فيلم جديد .",Neutral
+7,"Yesterday , رحت للمول واشتريت some new clothes .",Neutral
+8,"You know لما رحت للسوق today , it was really crowded .",Negative
+9,الحين لازم أروح للبقالة because we need some groceries .,Neutral
+10,الصراحة my weekend كان جداً ممتع !,Positive
+11,"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",Positive
+12,النادي اليوم كان fun لدرجة ما توقعت .,Positive
+13,الويكند الجاي we're planning نروح للبحر .,Neutral
+14,الويكند هذا I plan to go to the beach مع أصحابي .,Neutral
+15,اليوم I'm going to the mall عشان أشتري كم شغلة .,Neutral
+16,اليوم meeting was really productive والحمد لله .,Positive
+17,اليوم الجو جميل ، let's go to the park later .,Positive
+18,اليوم الجو كان very hot لدرجة إني ما قدرت أطلع من البيت .,Negative
+19,اليوم الجو كان مره hot ، ما قدرت أتحمل .,Negative
+20,"اليوم الجو مره حار , so I decided to stay indoors and watch a movie .",Neutral
+21,اليوم الصباح كان الجو حار ، so I decided to stay indoors .,Neutral
+22,اليوم الصبح I had the best coffee in town with my friends في الكافيه الجديد .,Positive
+23,اليوم الميتينغ كان long and exhausting .,Negative
+24,اليوم أنا عندي a really busy schedule .,Neutral
+25,اليوم آبديت شغلي على اللابتوب الجديد حقاي ، and it's super fast !,Positive
+26,اليوم رايح أعمل jogging في ال corniche .,Neutral
+27,اليوم رحنا للمول وشترينا a new phone .,Neutral
+28,اليوم صحيت متأخر and then I rushed to work .,Negative
+29,اليوم عندي meeting مع ال team عشان نرتب ال project .,Neutral
+30,اليوم عندي meeting مع الفريق في ال office .,Neutral
+31,اليوم عندي meeting مع المدير بعد الظهر ، فلازم أكون جاهز .,Neutral
+32,اليوم عندي presentation بخصوص المشروع الجديد .,Neutral
+33,"اليوم عندي شغل كثير , but I'll try to finish early .",Neutral
+34,اليوم في المول ، شفت my friends وانبسطنا كثير .,Positive
+35,اليوم قضيت وقت رائع at the beach with my family .,Positive
+36,اليوم كان so hectic ، ما قدرت أسوي أي شي !,Negative
+37,اليوم كان جداً busy وما لحقت أسوي كل شيء .,Negative
+38,اليوم كان عندي meeting مع الفريق وقررنا نبدأ ال project الأسبوع الجاي .,Neutral
+39,اليوم كان فيه meeting في المكتب وكل شيء كان great !,Positive
+40,"اليوم كان نفسي أروح للبحر , but I had too much work to finish .",Negative
+41,اليوم كانت meeting مرة productive .,Positive
+42,اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,Neutral
+43,اليوم كنت busy وما لحقت أخلص الشغل .,Negative
+44,كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,Positive
+45,اليوم كنت جداً busy وما قدرت أخلص كل ال tasks اللي عندي .,Negative
+46,اليوم كنت في المكتب and I finished the project ahead of time .,Positive
+47,اليوم كنت مشغول بشغلي ولكن at the end of the day everything worked out fine .,Positive
+48,اليوم كنت مشغول جداً ، بعدين قررت أروح ال gym وأتمرن .,Neutral
+49,اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,Neutral
+50,"إذا رحت للرياض , make sure to visit the new cultural district .",Neutral
+51,أبغى أروح to the new restaurant اللي فتح قريب من بيتي .,Neutral
+52,أتمنى انك enjoyed عطلتك في جدة !,Neutral
+53,"أكيد , after I finish my homework , راح أطلع مع الشباب .",Neutral
+54,أكيد ، I'll meet you بعد الصلاة .,Neutral
+55,"أكيد ، I’ll finish the project by tomorrow , إن شاء الله .",Neutral
+56,أكيد ، أنا recommended that المطعم اللي رحنا له أمس .,Neutral
+57,أكيد ، أنا حجزت فندق in Riyadh لثلاثة أيام .,Neutral
+58,أكيد ، خلينا نروح على mall بعد الشغل .,Neutral
+59,أكيد ، خلينا نروح لل mall بعدين نرجع نكمل شغلنا .,Neutral
+60,أكيد ، خلينا نروح لل mall بعدين نسوي shopping .,Neutral
+61,أكيد ، خليني أستخدم اللابتوب علشان finish this project on time .,Neutral
+62,أكيد ، عندي اجتماع مهم after work .,Neutral
+63,أكيد أنا حأنهي ال task ده اليوم .,Neutral
+64,أكيد أنا رايح الويكند إن شاء الله جده . You coming too ?,Neutral
+65,أكيد كانت رحلة amazing ما أنساها !,Positive
+66,أمس رحت للسوق and I found the best deal on electronics .,Positive
+67,أمس رحت للسوق وجبت بعض gadgets جديدة .,Neutral
+68,أمس رحت للمول وشريت some new clothes .,Neutral
+69,أمس رحنا للبحر and we had a fantastic time .,Positive
+70,أمس شفت فيلم جديد ، وكان honestly من أحلى الأفلام اللي شفتها .,Positive
+71,أمس كنا في المول ، وأخذنا break في ستاربكس .,Neutral
+72,أمس كنت في mall وجبت قهوة من Starbucks .,Neutral
+73,أمس كنت في the mall وساعدتني الموظفة هناك .,Neutral
+74,أمس كنت في المطعم and I ordered كبسة .,Neutral
+75,أمس كنت في المول وشفت a really nice dress !,Neutral
+76,أمس كنت في المول وشفت أخوي ، he was buying a new phone .,Neutral
+77,أمس كنت في مول ال Kingdom Center واشتريت new shoes .,Neutral
+78,أنا اليوم I have a lot of work بس ما أعرف كيف حخلصه .,Negative
+79,أنا اليوم I went to the store عشان أشتري بعض الأغراض للبيت .,Neutral
+80,أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,Neutral
+81,أنا اليوم رحت to the supermarket لأنه كان لازم أشتري بعض groceries .,Neutral
+82,أنا اليوم عندي meeting with my manager في المكتب .,Neutral
+83,أنا اليوم عندي meeting الساعة ٣ ، فلا تنس تتواصل معي later .,Neutral
+84,أنا اليوم عندي meeting مع أصدقائي في the coffee shop الساعة ستة .,Neutral
+85,أنا اليوم قررت أسوي workout في البيت .,Neutral
+86,أنا اليوم كان عندي meeting مع الفريق والشغل كان ممتاز .,Positive
+87,أنا اليوم كنت بشتغل on my computer وخلصت الشغل بسرعة .,Positive
+88,أنا اليوم مره tired ، ما نمت كويس البارحة .,Negative
+89,أنا اليوم مره tired وما عندي energy أسوي شي .,Negative
+90,أنا اليوم مشغول كثير because I have to finish the project .,Negative
+91,أنا اليوم هروح المول after I finish الشغل .,Neutral
+92,أنا أحب to explore new places around the المدينة .,Positive
+93,أنا أحب to go to the beach كل عطلة نهاية الأسبوع .,Positive
+94,أنا أحب to spend time with my family في نهاية الأسبوع .,Positive
+95,أنا أحب visiting my friends في الرياض during winter .,Positive
+96,أنا أحب أشوف movies في السينما .,Positive
+97,أنا أعتقد this movie is really amazing وما كنت أتوقع انه هيكون كذا .,Positive
+98,"أنا بروح السوق later , so خلي بالك .",Neutral
+99,أنا بشتري this jacket لأنه مره حلو .,Positive
+100,أنا تعبان today so ما أقدر أطلع معاكم .,Negative
+101,أنا تعبان اليوم because I stayed up late studying .,Negative
+102,أنا حاس إنه today حيكون يوم مره busy !,Neutral
+103,أنا حجزت flight للسعودية بكرة .,Neutral
+104,أنا حكيت to my friend إننا بنروح mall اليوم .,Neutral
+105,أنا دايمًا أحب أروح لل malls في ال weekend .,Positive
+106,أنا رايح to the mall with my friends عشان نشتري some new stuff .,Neutral
+107,أنا رايح to the supermarket because we need شوية حاجات .,Neutral
+108,أنا رايح للسوبرماركت after work عشان أشتري groceries .,Neutral
+109,أنا رايح للكافي عشان أعمل شوية work وأستمتع بالقهوة .,Positive
+110,أنا رايح للمول because I need to buy some groceries for dinner اليوم .,Neutral
+111,أنا رايحة للسوق because I need to buy some groceries .,Neutral
+112,أنا رحت to the market و شتريت شوية groceries .,Neutral
+113,أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,Neutral
+114,"أنا كنت in the mall , ولقيت a nice jacket .",Positive
+115,أنا كنت بالزحمة today but الحمد لله I made it on time .,Positive
+116,أنا كنت بتكلم مع صديقي yesterday about the project .,Neutral
+117,أنا كنت رحت to the market بس ما حصلت اللي أبغاه there .,Negative
+118,أنا كنت في the mall عشان أشتري new shoes .,Neutral
+119,أنا كنت في المطعم and I really enjoyed the meal .,Positive
+120,أنا ما أحب this kind of food لأنه it's too spicy for me .,Negative
+121,أنا ما أقدر أروح للدوام today because my car broke down .,Negative
+122,أنا ماراح أروح لل meeting بسبب ال traffic today .,Negative
+123,أنا مرّة excited لأنه عندي interview بكرة .,Positive
+124,"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",Positive
+125,أنا مرة excited عشان الرحلة الجديدة بكرة الصباح .,Positive
+126,أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,Neutral
+127,أنا مرة hungry وما أقدر wait for dinner .,Negative
+128,أنا مرة hungry وما عندي أي شيء في البيت .,Negative
+129,أنا مرة tired اليوم بعد ما خلصت شغلي .,Negative
+130,أنا مرة tired علشان ما نمت كويس yesterday .,Negative
+131,"أنا مرة تعبان today , لازم أرتاح شوي .",Negative
+132,أنا مرة تعبانه today because ما نمت كويس last night .,Negative
+133,أنا مره excited عشان الفعالية في الرياض بكرة .,Positive
+134,أنا مره تعبان today because كنت بأشتغل كثير yesterday .,Negative
+135,أنا ناوي أطلع with my friends tonight .,Neutral
+136,أنا مره تعبت ، I just need a break .,Neutral
+137,أمس ما قدرت أنام because I was thinking about the presentation today.,Negative
+138,أمس I went to the mall واشتريت some new clothes عشان العيد .,Neutral
+139,بصراحة ، the meeting was really productive اليوم .,Positive
+140,بصراحة ، أنا محتاج أغير my schedule because it's getting too hectic .,Negative
+141,تتوقعين نروح ال mall بعدين نرجع للبيت ؟,Neutral
+142,ترى I really enjoyed الرحلة اللي سويناها الأسبوع الماضي .,Positive
+143,ترى next week عندنا meeting مع الفريق .,Neutral
+144,ترى ال traffic اليوم كان فظيع ، تأخرت على meeting بسببها .,Negative
+145,جوّ الرياض هالأيام nice جداً !,Positive
+146,حضرت الاجتماع وكان المدير really impressed with the project .,Positive
+147,"حلو هذا الفستان , it's really stylish !",Positive
+148,حياناً I feel overwhelmed مرّة .,Negative
+149,خلصت الشغل and now I can relax .,Neutral
+150,خلصت الشغل وابغى relax شوي .,Neutral
+151,خلصت شغلي today ، الحمد لله .,Positive
+152,خليّنا نروح المول بعدين نتعشى dinner .,Neutral
+153,خلينا نروح to the mall عشان نبغى نشتري بعض الأشياء الجديدة .,Neutral
+154,خلينا نروح لستاربكس عشان نشرب قهوة ونعمل شوية work .,Neutral
+155,خلينا نروح للمول بعدين نأخذ coffee .,Neutral
+156,ذا الأسبوع كان so stressful ، ما نمت كويس .,Negative
+157,راح أروح المول later today بس ياليت ما يكون زحمة .,Neutral
+158,رايح المول later عشان أشتري بعض الأشياء .,Neutral
+159,رجعت البيت ولقيت ال Wi-Fi off ، إيش السالفة ؟,Negative
+160,رح أروح للمول بعد الظهر because I need to get a new laptop .,Neutral
+161,رحت السوق بس ما لقيت parking قريب .,Negative
+162,رحت للسوق yesterday عشان أشتري groceries الجديدة .,Neutral
+163,روحت the store عشان أشتري some groceries and then رجعت البيت .,Neutral
+164,سويت كل واجباتي today so I can relax مساءً .,Positive
+165,"شفت الفيلم الجديد أمس , وكان it was amazing !",Positive
+166,شفت الفيلم بس honestly ما عجبني مره .,Negative
+167,شكراً على ال help اللي قدمتوه في ال project .,Positive
+168,صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,Neutral
+169,كالعادة ، I forgot my keys في البيت !,Negative
+170,"كان الجو today جدا حار , so قررنا نروح للبحر .",Neutral
+171,كنت أبحث عن كتاب بس للأسف the store was out of stock .,Negative
+172,كنت أتسوق في المول and I found an amazing deal on shoes .,Positive
+173,كنت أتمشى في الشارع وفجأة I bumped into an old friend from college .,Neutral
+174,كنت أمشي في الحديقة when I found a beautiful flower .,Positive
+175,كنت جالس في الكافيه and I suddenly realized I forgot my keys .,Negative
+176,اليوم كنت بدرس في المكتب بس I got really distracted by a phone call .,Negative
+177,كنت في الرياض اليوم وكان الجو حار جداً ، but I still enjoyed my day .,Positive
+178,لا تنسى تحجز ال ticket حق السفر بكرة .,Neutral
+179,لازم نروح للسوبرماركت اليوم because we're out of groceries .,Neutral
+180,لما رحت المول ، I found the perfect dress for the party .,Positive
+181,لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,Neutral
+182,ليش ما نروح للمول ونشتري a new outfit ؟,Neutral
+183,ما أقدر أروح للدوام اليوم because I'm not feeling well .,Negative
+184,ما تقدر تروح السوق اليوم because it's closed .,Neutral
+185,ما رح أروح للمول اليوم لأن عندي meeting مهم .,Neutral
+186,ما عندي مشكلة نناقش هذا الموضوع later today .,Neutral
+187,ما عندي وقت right now بس ممكن نكمل بكرة ؟,Neutral
+188,مشتاق لك والله ! When are you coming back ?,Positive
+189,ممكن نتقابل بكره at 5 PM ؟,Neutral
+190,وافقت على العرض لأنه really interesting وما قدرت أرفض .,Positive
+191,والله yesterday كنت تعبان مرة وما قدرت أشتغل .,Negative
+192,والله ال weekend كان مرة زحمة في الرياض !,Negative
+193,والله الجو اليوم جميل ، let's go to the park after lunch .,Positive
+194,والله السوق اليوم كان crowded مرة .,Negative
+195,والله اليوم كان so tiring ما قدرت أسوي أي شي .,Negative
+196,والله اليوم كان super busy وما لحقت أسوي شي !,Negative
+197,وصلت البيت ولقيت my keys missing !,Negative
+198,يا جماعة ، let’s meet up at the café بالليل .,Neutral
+199,يا جماعة ، وين تبغون تروحون بعد ال concert ؟,Neutral
+200,يعني بصراحة كانوا very supportive في المشروع الجديد .,Positive

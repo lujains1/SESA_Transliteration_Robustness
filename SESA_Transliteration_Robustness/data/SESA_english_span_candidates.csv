@@ -1,0 +1,262 @@
+﻿sample_id,span_number,english_candidate,start_char,end_char,original_text,review_status,normalized_span
+1,1,I can't believe,0,15,I can't believe إنه الجو صار حلو جدا اليوم !,PENDING,i can't believe
+2,1,I can't wait,0,12,I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,PENDING,i can't wait
+2,2,and watch the new movie,37,60,I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,PENDING,and watch the new movie
+3,1,I went to the,0,13,I went to the سوبر ماركت أمس and bought some groceries .,PENDING,i went to the
+3,2,and bought some groceries,29,54,I went to the سوبر ماركت أمس and bought some groceries .,PENDING,and bought some groceries
+4,1,I’m so hungry,0,13,"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",PENDING,i’m so hungry
+4,2,burger,25,31,"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",PENDING,burger
+5,1,Today,0,5,Today كان عندي شغل كثير وبعد it was really exhausting .,PENDING,today
+5,2,it was really exhausting,29,53,Today كان عندي شغل كثير وبعد it was really exhausting .,PENDING,it was really exhausting
+6,1,Yesterday,0,9,"Yesterday , رحت المول with my friends and شفت فيلم جديد .",PENDING,yesterday
+6,2,with my friends and,22,41,"Yesterday , رحت المول with my friends and شفت فيلم جديد .",PENDING,with my friends and
+7,1,Yesterday,0,9,"Yesterday , رحت للمول واشتريت some new clothes .",PENDING,yesterday
+7,2,some new clothes,30,46,"Yesterday , رحت للمول واشتريت some new clothes .",PENDING,some new clothes
+8,1,You know,0,8,"You know لما رحت للسوق today , it was really crowded .",PENDING,you know
+8,2,today,23,28,"You know لما رحت للسوق today , it was really crowded .",PENDING,today
+8,3,it was really crowded,31,52,"You know لما رحت للسوق today , it was really crowded .",PENDING,it was really crowded
+9,1,because we need some groceries,24,54,الحين لازم أروح للبقالة because we need some groceries .,PENDING,because we need some groceries
+10,1,my weekend,8,18,الصراحة my weekend كان جداً ممتع !,PENDING,my weekend
+11,1,so beautiful and peaceful,11,36,"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",PENDING,so beautiful and peaceful
+11,2,too friendly and welcoming,50,76,"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",PENDING,too friendly and welcoming
+12,1,fun,17,20,النادي اليوم كان fun لدرجة ما توقعت .,PENDING,fun
+13,1,we're planning,14,28,الويكند الجاي we're planning نروح للبحر .,PENDING,we're planning
+14,1,I plan to go to the beach,12,37,الويكند هذا I plan to go to the beach مع أصحابي .,PENDING,i plan to go to the beach
+15,1,I'm going to the mall,6,27,اليوم I'm going to the mall عشان أشتري كم شغلة .,PENDING,i'm going to the mall
+16,1,meeting was really productive,6,35,اليوم meeting was really productive والحمد لله .,PENDING,meeting was really productive
+17,1,let's go to the park later,18,44,اليوم الجو جميل ، let's go to the park later .,PENDING,let's go to the park later
+18,1,very hot,15,23,اليوم الجو كان very hot لدرجة إني ما قدرت أطلع من البيت .,PENDING,very hot
+19,1,hot,19,22,اليوم الجو كان مره hot ، ما قدرت أتحمل .,PENDING,hot
+20,1,so I decided to stay indoors and watch a movie,21,67,"اليوم الجو مره حار , so I decided to stay indoors and watch a movie .",PENDING,so i decided to stay indoors and watch a movie
+21,1,so I decided to stay indoors,28,56,اليوم الصباح كان الجو حار ، so I decided to stay indoors .,PENDING,so i decided to stay indoors
+22,1,I had the best coffee in town with my friends,12,57,اليوم الصبح I had the best coffee in town with my friends في الكافيه الجديد .,PENDING,i had the best coffee in town with my friends
+23,1,long and exhausting,19,38,اليوم الميتينغ كان long and exhausting .,PENDING,long and exhausting
+24,1,a really busy schedule,15,37,اليوم أنا عندي a really busy schedule .,PENDING,a really busy schedule
+25,1,and it's super fast,44,63,اليوم آبديت شغلي على اللابتوب الجديد حقاي ، and it's super fast !,PENDING,and it's super fast
+26,1,jogging,16,23,اليوم رايح أعمل jogging في ال corniche .,PENDING,jogging
+26,2,corniche,30,38,اليوم رايح أعمل jogging في ال corniche .,PENDING,corniche
+27,1,a new phone,25,36,اليوم رحنا للمول وشترينا a new phone .,PENDING,a new phone
+28,1,and then I rushed to work,17,42,اليوم صحيت متأخر and then I rushed to work .,PENDING,and then i rushed to work
+29,1,meeting,11,18,اليوم عندي meeting مع ال team عشان نرتب ال project .,PENDING,meeting
+29,2,team,25,29,اليوم عندي meeting مع ال team عشان نرتب ال project .,PENDING,team
+29,3,project,43,50,اليوم عندي meeting مع ال team عشان نرتب ال project .,PENDING,project
+30,1,meeting,11,18,اليوم عندي meeting مع الفريق في ال office .,PENDING,meeting
+30,2,office,35,41,اليوم عندي meeting مع الفريق في ال office .,PENDING,office
+31,1,meeting,11,18,اليوم عندي meeting مع المدير بعد الظهر ، فلازم أكون جاهز .,PENDING,meeting
+32,1,presentation,11,23,اليوم عندي presentation بخصوص المشروع الجديد .,PENDING,presentation
+33,1,but I'll try to finish early,22,50,"اليوم عندي شغل كثير , but I'll try to finish early .",PENDING,but i'll try to finish early
+34,1,my friends,21,31,اليوم في المول ، شفت my friends وانبسطنا كثير .,PENDING,my friends
+35,1,at the beach with my family,20,47,اليوم قضيت وقت رائع at the beach with my family .,PENDING,at the beach with my family
+36,1,so hectic,10,19,اليوم كان so hectic ، ما قدرت أسوي أي شي !,PENDING,so hectic
+37,1,busy,15,19,اليوم كان جداً busy وما لحقت أسوي كل شيء .,PENDING,busy
+38,1,meeting,15,22,اليوم كان عندي meeting مع الفريق وقررنا نبدأ ال project الأسبوع الجاي .,PENDING,meeting
+38,2,project,48,55,اليوم كان عندي meeting مع الفريق وقررنا نبدأ ال project الأسبوع الجاي .,PENDING,project
+39,1,meeting,14,21,اليوم كان فيه meeting في المكتب وكل شيء كان great !,PENDING,meeting
+39,2,great,44,49,اليوم كان فيه meeting في المكتب وكل شيء كان great !,PENDING,great
+40,1,but I had too much work to finish,28,61,"اليوم كان نفسي أروح للبحر , but I had too much work to finish .",PENDING,but i had too much work to finish
+41,1,meeting,11,18,اليوم كانت meeting مرة productive .,PENDING,meeting
+41,2,productive,23,33,اليوم كانت meeting مرة productive .,PENDING,productive
+42,1,interesting,20,31,اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,PENDING,interesting
+42,2,tech issues,48,59,اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,PENDING,tech issues
+43,1,busy,10,14,اليوم كنت busy وما لحقت أخلص الشغل .,PENDING,busy
+44,1,with the management team,23,47,كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,PENDING,with the management team
+44,2,everything went smoothly,59,83,كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,PENDING,everything went smoothly
+45,1,busy,15,19,اليوم كنت جداً busy وما قدرت أخلص كل ال tasks اللي عندي .,PENDING,busy
+45,2,tasks,40,45,اليوم كنت جداً busy وما قدرت أخلص كل ال tasks اللي عندي .,PENDING,tasks
+46,1,and I finished the project ahead of time,20,60,اليوم كنت في المكتب and I finished the project ahead of time .,PENDING,and i finished the project ahead of time
+47,1,at the end of the day everything worked out fine,27,75,اليوم كنت مشغول بشغلي ولكن at the end of the day everything worked out fine .,PENDING,at the end of the day everything worked out fine
+48,1,gym,42,45,اليوم كنت مشغول جداً ، بعدين قررت أروح ال gym وأتمرن .,PENDING,gym
+49,1,shopping mall,19,32,اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,PENDING,shopping mall
+49,2,errands,47,54,اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,PENDING,errands
+50,1,make sure to visit the new cultural district,17,61,"إذا رحت للرياض , make sure to visit the new cultural district .",PENDING,make sure to visit the new cultural district
+51,1,to the new restaurant,10,31,أبغى أروح to the new restaurant اللي فتح قريب من بيتي .,PENDING,to the new restaurant
+52,1,enjoyed,10,17,أتمنى انك enjoyed عطلتك في جدة !,PENDING,enjoyed
+53,1,after I finish my homework,7,33,"أكيد , after I finish my homework , راح أطلع مع الشباب .",PENDING,after i finish my homework
+54,1,I'll meet you,7,20,أكيد ، I'll meet you بعد الصلاة .,PENDING,i'll meet you
+55,1,I’ll finish the project by tomorrow,7,42,"أكيد ، I’ll finish the project by tomorrow , إن شاء الله .",PENDING,i’ll finish the project by tomorrow
+56,1,recommended that,11,27,أكيد ، أنا recommended that المطعم اللي رحنا له أمس .,PENDING,recommended that
+57,1,in Riyadh,21,30,أكيد ، أنا حجزت فندق in Riyadh لثلاثة أيام .,PENDING,in riyadh
+58,1,mall,22,26,أكيد ، خلينا نروح على mall بعد الشغل .,PENDING,mall
+59,1,mall,21,25,أكيد ، خلينا نروح لل mall بعدين نرجع نكمل شغلنا .,PENDING,mall
+60,1,mall,21,25,أكيد ، خلينا نروح لل mall بعدين نسوي shopping .,PENDING,mall
+60,2,shopping,37,45,أكيد ، خلينا نروح لل mall بعدين نسوي shopping .,PENDING,shopping
+61,1,finish this project on time,35,62,أكيد ، خليني أستخدم اللابتوب علشان finish this project on time .,PENDING,finish this project on time
+62,1,after work,23,33,أكيد ، عندي اجتماع مهم after work .,PENDING,after work
+63,1,task,18,22,أكيد أنا حأنهي ال task ده اليوم .,PENDING,task
+64,1,You coming too,40,54,أكيد أنا رايح الويكند إن شاء الله جده . You coming too ?,PENDING,you coming too
+65,1,amazing,15,22,أكيد كانت رحلة amazing ما أنساها !,PENDING,amazing
+66,1,and I found the best deal on electronics,14,54,أمس رحت للسوق and I found the best deal on electronics .,PENDING,and i found the best deal on electronics
+67,1,gadgets,23,30,أمس رحت للسوق وجبت بعض gadgets جديدة .,PENDING,gadgets
+68,1,some new clothes,20,36,أمس رحت للمول وشريت some new clothes .,PENDING,some new clothes
+69,1,and we had a fantastic time,15,42,أمس رحنا للبحر and we had a fantastic time .,PENDING,and we had a fantastic time
+70,1,honestly,25,33,أمس شفت فيلم جديد ، وكان honestly من أحلى الأفلام اللي شفتها .,PENDING,honestly
+71,1,break,26,31,أمس كنا في المول ، وأخذنا break في ستاربكس .,PENDING,break
+72,1,mall,11,15,أمس كنت في mall وجبت قهوة من Starbucks .,PENDING,mall
+72,2,Starbucks,29,38,أمس كنت في mall وجبت قهوة من Starbucks .,PENDING,starbucks
+73,1,the mall,11,19,أمس كنت في the mall وساعدتني الموظفة هناك .,PENDING,the mall
+74,1,and I ordered,18,31,أمس كنت في المطعم and I ordered كبسة .,PENDING,and i ordered
+75,1,a really nice dress,22,41,أمس كنت في المول وشفت a really nice dress !,PENDING,a really nice dress
+76,1,he was buying a new phone,29,54,أمس كنت في المول وشفت أخوي ، he was buying a new phone .,PENDING,he was buying a new phone
+77,1,Kingdom Center,18,32,أمس كنت في مول ال Kingdom Center واشتريت new shoes .,PENDING,kingdom center
+77,2,new shoes,41,50,أمس كنت في مول ال Kingdom Center واشتريت new shoes .,PENDING,new shoes
+78,1,I have a lot of work,10,30,أنا اليوم I have a lot of work بس ما أعرف كيف حخلصه .,PENDING,i have a lot of work
+79,1,I went to the store,10,29,أنا اليوم I went to the store عشان أشتري بعض الأغراض للبيت .,PENDING,i went to the store
+80,1,went to the market,10,28,أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,PENDING,went to the market
+80,2,groceries,40,49,أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,PENDING,groceries
+81,1,to the supermarket,14,32,أنا اليوم رحت to the supermarket لأنه كان لازم أشتري بعض groceries .,PENDING,to the supermarket
+81,2,groceries,57,66,أنا اليوم رحت to the supermarket لأنه كان لازم أشتري بعض groceries .,PENDING,groceries
+82,1,meeting with my manager,15,38,أنا اليوم عندي meeting with my manager في المكتب .,PENDING,meeting with my manager
+83,1,meeting,15,22,أنا اليوم عندي meeting الساعة ٣ ، فلا تنس تتواصل معي later .,PENDING,meeting
+83,2,later,53,58,أنا اليوم عندي meeting الساعة ٣ ، فلا تنس تتواصل معي later .,PENDING,later
+84,1,meeting,15,22,أنا اليوم عندي meeting مع أصدقائي في the coffee shop الساعة ستة .,PENDING,meeting
+84,2,the coffee shop,37,52,أنا اليوم عندي meeting مع أصدقائي في the coffee shop الساعة ستة .,PENDING,the coffee shop
+85,1,workout,20,27,أنا اليوم قررت أسوي workout في البيت .,PENDING,workout
+86,1,meeting,19,26,أنا اليوم كان عندي meeting مع الفريق والشغل كان ممتاز .,PENDING,meeting
+87,1,on my computer,20,34,أنا اليوم كنت بشتغل on my computer وخلصت الشغل بسرعة .,PENDING,on my computer
+88,1,tired,14,19,أنا اليوم مره tired ، ما نمت كويس البارحة .,PENDING,tired
+89,1,tired,14,19,أنا اليوم مره tired وما عندي energy أسوي شي .,PENDING,tired
+89,2,energy,29,35,أنا اليوم مره tired وما عندي energy أسوي شي .,PENDING,energy
+90,1,because I have to finish the project,21,57,أنا اليوم مشغول كثير because I have to finish the project .,PENDING,because i have to finish the project
+91,1,after I finish,21,35,أنا اليوم هروح المول after I finish الشغل .,PENDING,after i finish
+92,1,to explore new places around the,8,40,أنا أحب to explore new places around the المدينة .,PENDING,to explore new places around the
+93,1,to go to the beach,8,26,أنا أحب to go to the beach كل عطلة نهاية الأسبوع .,PENDING,to go to the beach
+94,1,to spend time with my family,8,36,أنا أحب to spend time with my family في نهاية الأسبوع .,PENDING,to spend time with my family
+95,1,visiting my friends,8,27,أنا أحب visiting my friends في الرياض during winter .,PENDING,visiting my friends
+95,2,during winter,38,51,أنا أحب visiting my friends في الرياض during winter .,PENDING,during winter
+96,1,movies,13,19,أنا أحب أشوف movies في السينما .,PENDING,movies
+97,1,this movie is really amazing,10,38,أنا أعتقد this movie is really amazing وما كنت أتوقع انه هيكون كذا .,PENDING,this movie is really amazing
+98,1,later,15,20,"أنا بروح السوق later , so خلي بالك .",PENDING,later
+98,2,so,23,25,"أنا بروح السوق later , so خلي بالك .",PENDING,so
+99,1,this jacket,10,21,أنا بشتري this jacket لأنه مره حلو .,PENDING,this jacket
+100,1,today so,10,18,أنا تعبان today so ما أقدر أطلع معاكم .,PENDING,today so
+101,1,because I stayed up late studying,16,49,أنا تعبان اليوم because I stayed up late studying .,PENDING,because i stayed up late studying
+102,1,today,12,17,أنا حاس إنه today حيكون يوم مره busy !,PENDING,today
+102,2,busy,32,36,أنا حاس إنه today حيكون يوم مره busy !,PENDING,busy
+103,1,flight,9,15,أنا حجزت flight للسعودية بكرة .,PENDING,flight
+104,1,to my friend,9,21,أنا حكيت to my friend إننا بنروح mall اليوم .,PENDING,to my friend
+104,2,mall,33,37,أنا حكيت to my friend إننا بنروح mall اليوم .,PENDING,mall
+105,1,malls,23,28,أنا دايمًا أحب أروح لل malls في ال weekend .,PENDING,malls
+105,2,weekend,35,42,أنا دايمًا أحب أروح لل malls في ال weekend .,PENDING,weekend
+106,1,to the mall with my friends,9,36,أنا رايح to the mall with my friends عشان نشتري some new stuff .,PENDING,to the mall with my friends
+106,2,some new stuff,48,62,أنا رايح to the mall with my friends عشان نشتري some new stuff .,PENDING,some new stuff
+107,1,to the supermarket because we need,9,43,أنا رايح to the supermarket because we need شوية حاجات .,PENDING,to the supermarket because we need
+108,1,after work,21,31,أنا رايح للسوبرماركت after work عشان أشتري groceries .,PENDING,after work
+108,2,groceries,43,52,أنا رايح للسوبرماركت after work عشان أشتري groceries .,PENDING,groceries
+109,1,work,31,35,أنا رايح للكافي عشان أعمل شوية work وأستمتع بالقهوة .,PENDING,work
+110,1,because I need to buy some groceries for dinner,15,62,أنا رايح للمول because I need to buy some groceries for dinner اليوم .,PENDING,because i need to buy some groceries for dinner
+111,1,because I need to buy some groceries,16,52,أنا رايحة للسوق because I need to buy some groceries .,PENDING,because i need to buy some groceries
+112,1,to the market,8,21,أنا رحت to the market و شتريت شوية groceries .,PENDING,to the market
+112,2,groceries,35,44,أنا رحت to the market و شتريت شوية groceries .,PENDING,groceries
+113,1,mall,11,15,أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,PENDING,mall
+113,2,new shoes,24,33,أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,PENDING,new shoes
+113,3,sale,47,51,أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,PENDING,sale
+114,1,in the mall,8,19,"أنا كنت in the mall , ولقيت a nice jacket .",PENDING,in the mall
+114,2,a nice jacket,28,41,"أنا كنت in the mall , ولقيت a nice jacket .",PENDING,a nice jacket
+115,1,today but,16,25,أنا كنت بالزحمة today but الحمد لله I made it on time .,PENDING,today but
+115,2,I made it on time,36,53,أنا كنت بالزحمة today but الحمد لله I made it on time .,PENDING,i made it on time
+116,1,yesterday about the project,23,50,أنا كنت بتكلم مع صديقي yesterday about the project .,PENDING,yesterday about the project
+117,1,to the market,12,25,أنا كنت رحت to the market بس ما حصلت اللي أبغاه there .,PENDING,to the market
+117,2,there,48,53,أنا كنت رحت to the market بس ما حصلت اللي أبغاه there .,PENDING,there
+118,1,the mall,11,19,أنا كنت في the mall عشان أشتري new shoes .,PENDING,the mall
+118,2,new shoes,31,40,أنا كنت في the mall عشان أشتري new shoes .,PENDING,new shoes
+119,1,and I really enjoyed the meal,18,47,أنا كنت في المطعم and I really enjoyed the meal .,PENDING,and i really enjoyed the meal
+120,1,this kind of food,11,28,أنا ما أحب this kind of food لأنه it's too spicy for me .,PENDING,this kind of food
+120,2,it's too spicy for me,34,55,أنا ما أحب this kind of food لأنه it's too spicy for me .,PENDING,it's too spicy for me
+121,1,today because my car broke down,24,55,أنا ما أقدر أروح للدوام today because my car broke down .,PENDING,today because my car broke down
+122,1,meeting,18,25,أنا ماراح أروح لل meeting بسبب ال traffic today .,PENDING,meeting
+122,2,traffic today,34,47,أنا ماراح أروح لل meeting بسبب ال traffic today .,PENDING,traffic today
+123,1,excited,9,16,أنا مرّة excited لأنه عندي interview بكرة .,PENDING,excited
+123,2,interview,27,36,أنا مرّة excited لأنه عندي interview بكرة .,PENDING,interview
+124,1,enjoy the weather today,8,31,"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",PENDING,enjoy the weather today
+124,2,ourselves for the rain later,47,75,"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",PENDING,ourselves for the rain later
+125,1,excited,8,15,أنا مرة excited عشان الرحلة الجديدة بكرة الصباح .,PENDING,excited
+126,1,hungry,8,14,أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,PENDING,hungry
+126,2,steakhouse,26,36,أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,PENDING,steakhouse
+127,1,hungry,8,14,أنا مرة hungry وما أقدر wait for dinner .,PENDING,hungry
+127,2,wait for dinner,24,39,أنا مرة hungry وما أقدر wait for dinner .,PENDING,wait for dinner
+128,1,hungry,8,14,أنا مرة hungry وما عندي أي شيء في البيت .,PENDING,hungry
+129,1,tired,8,13,أنا مرة tired اليوم بعد ما خلصت شغلي .,PENDING,tired
+130,1,tired,8,13,أنا مرة tired علشان ما نمت كويس yesterday .,PENDING,tired
+130,2,yesterday,32,41,أنا مرة tired علشان ما نمت كويس yesterday .,PENDING,yesterday
+131,1,today,14,19,"أنا مرة تعبان today , لازم أرتاح شوي .",PENDING,today
+132,1,today because,15,28,أنا مرة تعبانه today because ما نمت كويس last night .,PENDING,today because
+132,2,last night,41,51,أنا مرة تعبانه today because ما نمت كويس last night .,PENDING,last night
+133,1,excited,8,15,أنا مره excited عشان الفعالية في الرياض بكرة .,PENDING,excited
+134,1,today because,14,27,أنا مره تعبان today because كنت بأشتغل كثير yesterday .,PENDING,today because
+134,2,yesterday,44,53,أنا مره تعبان today because كنت بأشتغل كثير yesterday .,PENDING,yesterday
+135,1,with my friends tonight,14,37,أنا ناوي أطلع with my friends tonight .,PENDING,with my friends tonight
+136,1,I just need a break,15,34,أنا مره تعبت ، I just need a break .,PENDING,i just need a break
+137,1,because I was thinking about the presentation today,17,68,أمس ما قدرت أنام because I was thinking about the presentation today.,PENDING,because i was thinking about the presentation today
+138,1,I went to the mall,4,22,أمس I went to the mall واشتريت some new clothes عشان العيد .,PENDING,i went to the mall
+138,2,some new clothes,31,47,أمس I went to the mall واشتريت some new clothes عشان العيد .,PENDING,some new clothes
+139,1,the meeting was really productive,9,42,بصراحة ، the meeting was really productive اليوم .,PENDING,the meeting was really productive
+140,1,my schedule because it's getting too hectic,24,67,بصراحة ، أنا محتاج أغير my schedule because it's getting too hectic .,PENDING,my schedule because it's getting too hectic
+141,1,mall,16,20,تتوقعين نروح ال mall بعدين نرجع للبيت ؟,PENDING,mall
+142,1,I really enjoyed,4,20,ترى I really enjoyed الرحلة اللي سويناها الأسبوع الماضي .,PENDING,i really enjoyed
+143,1,next week,4,13,ترى next week عندنا meeting مع الفريق .,PENDING,next week
+143,2,meeting,20,27,ترى next week عندنا meeting مع الفريق .,PENDING,meeting
+144,1,traffic,7,14,ترى ال traffic اليوم كان فظيع ، تأخرت على meeting بسببها .,PENDING,traffic
+144,2,meeting,42,49,ترى ال traffic اليوم كان فظيع ، تأخرت على meeting بسببها .,PENDING,meeting
+145,1,nice,19,23,جوّ الرياض هالأيام nice جداً !,PENDING,nice
+146,1,really impressed with the project,26,59,حضرت الاجتماع وكان المدير really impressed with the project .,PENDING,really impressed with the project
+147,1,it's really stylish,18,37,"حلو هذا الفستان , it's really stylish !",PENDING,it's really stylish
+148,1,I feel overwhelmed,7,25,حياناً I feel overwhelmed مرّة .,PENDING,i feel overwhelmed
+149,1,and now I can relax,11,30,خلصت الشغل and now I can relax .,PENDING,and now i can relax
+150,1,relax,17,22,خلصت الشغل وابغى relax شوي .,PENDING,relax
+151,1,today,10,15,خلصت شغلي today ، الحمد لله .,PENDING,today
+152,1,dinner,30,36,خليّنا نروح المول بعدين نتعشى dinner .,PENDING,dinner
+153,1,to the mall,11,22,خلينا نروح to the mall عشان نبغى نشتري بعض الأشياء الجديدة .,PENDING,to the mall
+154,1,work,46,50,خلينا نروح لستاربكس عشان نشرب قهوة ونعمل شوية work .,PENDING,work
+155,1,coffee,28,34,خلينا نروح للمول بعدين نأخذ coffee .,PENDING,coffee
+156,1,so stressful,15,27,ذا الأسبوع كان so stressful ، ما نمت كويس .,PENDING,so stressful
+157,1,later today,15,26,راح أروح المول later today بس ياليت ما يكون زحمة .,PENDING,later today
+158,1,later,11,16,رايح المول later عشان أشتري بعض الأشياء .,PENDING,later
+159,1,Wi-Fi off,20,29,رجعت البيت ولقيت ال Wi-Fi off ، إيش السالفة ؟,PENDING,wi-fi off
+160,1,because I need to get a new laptop,24,58,رح أروح للمول بعد الظهر because I need to get a new laptop .,PENDING,because i need to get a new laptop
+161,1,parking,21,28,رحت السوق بس ما لقيت parking قريب .,PENDING,parking
+162,1,yesterday,10,19,رحت للسوق yesterday عشان أشتري groceries الجديدة .,PENDING,yesterday
+162,2,groceries,31,40,رحت للسوق yesterday عشان أشتري groceries الجديدة .,PENDING,groceries
+163,1,the store,5,14,روحت the store عشان أشتري some groceries and then رجعت البيت .,PENDING,the store
+163,2,some groceries and then,26,49,روحت the store عشان أشتري some groceries and then رجعت البيت .,PENDING,some groceries and then
+164,1,today so I can relax,16,36,سويت كل واجباتي today so I can relax مساءً .,PENDING,today so i can relax
+165,1,it was amazing,29,43,"شفت الفيلم الجديد أمس , وكان it was amazing !",PENDING,it was amazing
+166,1,honestly,14,22,شفت الفيلم بس honestly ما عجبني مره .,PENDING,honestly
+167,1,help,13,17,شكراً على ال help اللي قدمتوه في ال project .,PENDING,help
+167,2,project,36,43,شكراً على ال help اللي قدمتوه في ال project .,PENDING,project
+168,1,laptop,19,25,صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,PENDING,laptop
+168,2,restart,38,45,صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,PENDING,restart
+169,1,I forgot my keys,10,26,كالعادة ، I forgot my keys في البيت !,PENDING,i forgot my keys
+170,1,today,9,14,"كان الجو today جدا حار , so قررنا نروح للبحر .",PENDING,today
+170,2,so,25,27,"كان الجو today جدا حار , so قررنا نروح للبحر .",PENDING,so
+171,1,the store was out of stock,26,52,كنت أبحث عن كتاب بس للأسف the store was out of stock .,PENDING,the store was out of stock
+172,1,and I found an amazing deal on shoes,19,55,كنت أتسوق في المول and I found an amazing deal on shoes .,PENDING,and i found an amazing deal on shoes
+173,1,I bumped into an old friend from college,26,66,كنت أتمشى في الشارع وفجأة I bumped into an old friend from college .,PENDING,i bumped into an old friend from college
+174,1,when I found a beautiful flower,20,51,كنت أمشي في الحديقة when I found a beautiful flower .,PENDING,when i found a beautiful flower
+175,1,and I suddenly realized I forgot my keys,20,60,كنت جالس في الكافيه and I suddenly realized I forgot my keys .,PENDING,and i suddenly realized i forgot my keys
+176,1,I got really distracted by a phone call,28,67,اليوم كنت بدرس في المكتب بس I got really distracted by a phone call .,PENDING,i got really distracted by a phone call
+177,1,but I still enjoyed my day,41,67,كنت في الرياض اليوم وكان الجو حار جداً ، but I still enjoyed my day .,PENDING,but i still enjoyed my day
+178,1,ticket,16,22,لا تنسى تحجز ال ticket حق السفر بكرة .,PENDING,ticket
+179,1,because we're out of groceries,28,58,لازم نروح للسوبرماركت اليوم because we're out of groceries .,PENDING,because we're out of groceries
+180,1,I found the perfect dress for the party,16,55,لما رحت المول ، I found the perfect dress for the party .,PENDING,i found the perfect dress for the party
+181,1,window,23,29,لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,PENDING,window
+181,2,air,42,45,لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,PENDING,air
+182,1,a new outfit,25,37,ليش ما نروح للمول ونشتري a new outfit ؟,PENDING,a new outfit
+183,1,because I'm not feeling well,26,54,ما أقدر أروح للدوام اليوم because I'm not feeling well .,PENDING,because i'm not feeling well
+184,1,because it's closed,25,44,ما تقدر تروح السوق اليوم because it's closed .,PENDING,because it's closed
+185,1,meeting,32,39,ما رح أروح للمول اليوم لأن عندي meeting مهم .,PENDING,meeting
+186,1,later today,32,43,ما عندي مشكلة نناقش هذا الموضوع later today .,PENDING,later today
+187,1,right now,12,21,ما عندي وقت right now بس ممكن نكمل بكرة ؟,PENDING,right now
+188,1,When are you coming back,17,41,مشتاق لك والله ! When are you coming back ?,PENDING,when are you coming back
+189,1,at,17,19,ممكن نتقابل بكره at 5 PM ؟,PENDING,at
+189,2,PM,22,24,ممكن نتقابل بكره at 5 PM ؟,PENDING,pm
+190,1,really interesting,21,39,وافقت على العرض لأنه really interesting وما قدرت أرفض .,PENDING,really interesting
+191,1,yesterday,6,15,والله yesterday كنت تعبان مرة وما قدرت أشتغل .,PENDING,yesterday
+192,1,weekend,9,16,والله ال weekend كان مرة زحمة في الرياض !,PENDING,weekend
+193,1,let's go to the park after lunch,24,56,والله الجو اليوم جميل ، let's go to the park after lunch .,PENDING,let's go to the park after lunch
+194,1,crowded,22,29,والله السوق اليوم كان crowded مرة .,PENDING,crowded
+195,1,so tiring,16,25,والله اليوم كان so tiring ما قدرت أسوي أي شي .,PENDING,so tiring
+196,1,super busy,16,26,والله اليوم كان super busy وما لحقت أسوي شي !,PENDING,super busy
+197,1,my keys missing,17,32,وصلت البيت ولقيت my keys missing !,PENDING,my keys missing
+198,1,let’s meet up at the café,11,36,يا جماعة ، let’s meet up at the café بالليل .,PENDING,let’s meet up at the café
+199,1,concert,35,42,يا جماعة ، وين تبغون تروحون بعد ال concert ؟,PENDING,concert
+200,1,very supportive,18,33,يعني بصراحة كانوا very supportive في المشروع الجديد .,PENDING,very supportive

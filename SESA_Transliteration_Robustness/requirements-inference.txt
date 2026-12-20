@@ -1,0 +1,6 @@
+-r requirements.txt
+# Recorded inference versions. Select compatible CUDA build of torch as needed.
+torch==2.11.0
+transformers==5.20.2
+sentencepiece
+protobuf

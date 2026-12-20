@@ -1,0 +1,203 @@
+﻿Normalized lookup key,Proposed Arabic script_r1,decision_r1,decision_r2,Corrected Arabic-script_r1,Corrected Arabic-script_r2,agreement
+a new outfit,أ نيو آوتفت,correct,correct,,,True
+a new phone,أ نيو فون,correct,correct,,,True
+a nice jacket,أ نايس جاكيت,correct,correct,,,True
+a really busy schedule,أ ريلي بيزي سكيجول,correct,needs correction,,أ ريلي بيزي سكجول,False
+a really nice dress,أ ريلي نايس دريس,correct,correct,,,True
+after i finish,آفتر آي فنيش,needs correction,needs correction,آفتر آي فينش,آفتر آي فينش,True
+after i finish my homework,آفتر آي فنيش ماي هوموورك,needs correction,needs correction,آفتر آي فينش ماي هوموورك,آفتر آي فينش ماي هوموورك,True
+after work,آفتر وورك,correct,correct,,,True
+air,إير,correct,correct,,,True
+amazing,أميزنق,correct,correct,,,True
+and bought some groceries,أند بوت سم قروسريز,correct,correct,,,True
+and i finished the project ahead of time,أند آي فنيشت ذا بروجيكت أهيد أوف تايم,needs correction,needs correction,أند آي فينيشد ذا بروجيكت أهيد أوف تايم,أند آي فينيشد ذا بروجيكت أهيد أوف تايم,True
+and i found an amazing deal on shoes,أند آي فاوند أن أميزنق ديل أون شوز,correct,correct,,,True
+and i found the best deal on electronics,أند آي فاوند ذا بيست ديل أون إلكترونكس,correct,correct,,,True
+and i ordered,أند آي أوردرد,correct,correct,,,True
+and i really enjoyed the meal,أند آي ريلي إنجويد ذا ميل,correct,correct,,,True
+and i suddenly realized i forgot my keys,أند آي سدنلي ريالايرزد آي فورقات ماي كيز,needs correction,needs correction,أند آي سدنلي ريلايزد آي فورقات ماي كيز,أند آي سدنلي ريلايزد آي فورقات ماي كيز,True
+and it's super fast,أند إتس سوبر فاست,correct,correct,,,True
+and now i can relax,أند ناو آي كان ريلاكس,correct,correct,,,True
+and then i rushed to work,أند ذن آي راشت تو وورك,needs correction,needs correction,أند ذن آي راشد تو وورك,أند ذن آي راشد تو وورك,True
+and watch the new movie,أند واتش ذا نيو موفي,correct,correct,,,True
+and we had a fantastic time,أند وي هاد أ فانتاستك تايم,correct,correct,,,True
+at,آت,correct,correct,,,True
+at the beach with my family,آت ذا بيتش ويذ ماي فاميلي,needs correction,needs correction,آت ذا بيتش وذ ماي فاميلي,آت ذا بيتش وذ ماي فاميلي,True
+at the end of the day everything worked out fine,آت ذي إند أوف ذا داي إفريثنق ووركت آوت فاين,needs correction,needs correction,آت ذي إند أوف ذا داي إفريثنق ووركد آوت فاين,آت ذي إند أوف ذا داي إفريثنق ووركد آوت فاين,True
+because i have to finish the project,بيكوز آي هاف تو فنيش ذا بروجيكت,needs correction,needs correction,بيكوز آي هاف تو فينش ذا بروجيكت,بيكوز آي هاف تو فينش ذا بروجيكت,True
+because i need to buy some groceries,بيكوز آي نيد تو باي سم قروسريز,correct,correct,,,True
+because i need to buy some groceries for dinner,بيكوز آي نيد تو باي سم قروسريز فور دينر,correct,correct,,,True
+because i need to get a new laptop,بيكوز آي نيد تو قيت أ نيو لابتوب,correct,correct,,,True
+because i stayed up late studying,بيكوز آي ستيد أب ليت ستدينق,correct,correct,,,True
+because i was thinking about the presentation today,بيكوز آي واز ثنكنق أباوت ذا بريزنتيشن توداي,needs correction,needs correction,,,True
+because i'm not feeling well,بيكوز آيم نوت فيلنق ويل,correct,correct,,,True
+because it's closed,بيكوز إتس كلوزد,correct,correct,,,True
+because we need some groceries,بيكوز وي نيد سم قروسريز,correct,correct,,,True
+because we're out of groceries,بيكوز وير آوت أوف قروسريز,correct,correct,,,True
+break,بريك,correct,correct,,,True
+burger,برقر,correct,correct,,,True
+busy,بيزي,correct,correct,,,True
+but i had too much work to finish,بت آي هاد تو ماتش وورك تو فنيش,needs correction,needs correction,بت آي هاد تو ماتش وورك تو فينش,بت آي هاد تو ماتش وورك تو فينش,True
+but i still enjoyed my day,بت آي ستل إنجويد ماي داي,correct,correct,,,True
+but i'll try to finish early,بت آيل تراي تو فنيش إيرلي,needs correction,needs correction,بت آيل تراي تو فينش إيرلي,بت آيل تراي تو فينش إيرلي,True
+coffee,كوفي,correct,correct,,,True
+concert,كونسرت,correct,correct,,,True
+corniche,كورنيش,correct,correct,,,True
+crowded,كراودد,correct,correct,,,True
+dinner,دينر,correct,correct,,,True
+during winter,ديورينق وينتر,correct,correct,,,True
+energy,إنرجي,correct,correct,,,True
+enjoy the weather today,إنجوي ذا ويذر توداي,correct,correct,,,True
+enjoyed,إنجويد,correct,correct,,,True
+errands,إيرندز,correct,correct,,,True
+everything went smoothly,إفريثنق وينت سموذلي,correct,correct,,,True
+excited,إكسايتد,correct,correct,,,True
+finish this project on time,فنيش ذس بروجيكت أون تايم,needs correction,needs correction,فينش ذس بروجيكت أون تايم,فينش ذس بروجيكت أون تايم,True
+flight,فلايت,correct,correct,,,True
+fun,فن,correct,correct,,,True
+gadgets,قادجتس,correct,correct,,,True
+great,قريت,correct,correct,,,True
+groceries,قروسريز,correct,correct,,,True
+gym,جيم,correct,correct,,,True
+he was buying a new phone,هي واز باينق أ نيو فون,correct,correct,,,True
+help,هيلب,correct,correct,,,True
+honestly,أونستلي,correct,correct,,,True
+hot,هوت,correct,correct,,,True
+hungry,هنقري,correct,correct,,,True
+i bumped into an old friend from college,آي بامبت إنتو أن أولد فريند فروم كولج,correct,correct,,,True
+i can't believe,آي كانت بليف,correct,correct,,,True
+i can't wait,آي كانت ويت,correct,correct,,,True
+i feel overwhelmed,آي فيل أوفرويلمد,correct,correct,,,True
+i forgot my keys,آي فورقات ماي كيز,correct,correct,,,True
+i found the perfect dress for the party,آي فاوند ذا بيرفكت دريس فور ذا بارتي,correct,correct,,,True
+i got really distracted by a phone call,آي قوت ريلي دستراكتد باي أ فون كول,correct,correct,,,True
+i had the best coffee in town with my friends,آي هاد ذا بيست كوفي إن تاون ويذ ماي فريندز,correct,needs correction,,آي هاد ذا بيست كوفي إن تاون وذ ماي فريندز,False
+i have a lot of work,آي هاف أ لوت أوف وورك,correct,correct,,,True
+i just need a break,آي جست نيد أ بريك,correct,correct,,,True
+i made it on time,آي ميد إت أون تايم,correct,correct,,,True
+i plan to go to the beach,آي بلان تو قو تو ذا بيتش,correct,correct,,,True
+i really enjoyed,آي ريلي إنجويد,correct,correct,,,True
+i went to the,آي وينت تو ذا,correct,correct,,,True
+i went to the mall,آي وينت تو ذا مول,correct,correct,,,True
+i went to the store,آي وينت تو ذا ستور,correct,correct,,,True
+i'll meet you,آيل ميت يو,correct,correct,,,True
+i'm going to the mall,آيم قوينق تو ذا مول,correct,correct,,,True
+in riyadh,إن رياض,correct,correct,,,True
+in the mall,إن ذا مول,correct,correct,,,True
+interesting,إنترستنق,correct,correct,,,True
+interview,إنترفيو,correct,correct,,,True
+it was amazing,إت واز أميزنق,correct,correct,,,True
+it was really crowded,إت واز ريلي كراودد,correct,correct,,,True
+it was really exhausting,إت واز ريلي إقزوستنق,correct,correct,,,True
+it's really stylish,إتس ريلي ستايلش,correct,correct,,,True
+it's too spicy for me,إتس تو سبايسي فور مي,correct,correct,,,True
+i’ll finish the project by tomorrow,آيل فنيش ذا بروجيكت باي تومورو,needs correction,needs correction,آيل فينش ذا بروجيكت باي تومورو,آيل فينش ذا بروجيكت باي تومورو,True
+i’m so hungry,آيم سو هنقري,correct,correct,,,True
+jogging,جوقنق,correct,correct,,,True
+kingdom center,كينقدوم سنتر,correct,correct,,,True
+laptop,لابتوب,correct,correct,,,True
+last night,لاست نايت,correct,correct,,,True
+later,ليتر,correct,correct,,,True
+later today,ليتر توداي,correct,correct,,,True
+let's go to the park after lunch,لتس قو تو ذا بارك آفتر لانش,correct,correct,,,True
+let's go to the park later,لتس قو تو ذا بارك ليتر,correct,correct,,,True
+let’s meet up at the café,لتس ميت أب آت ذا كافيه,correct,correct,,,True
+long and exhausting,لونق أند إقزوستنق,correct,correct,,,True
+make sure to visit the new cultural district,ميك شور تو فيزت ذا نيو كالتشرال ديستركت,correct,correct,,,True
+mall,مول,correct,correct,,,True
+malls,مولز,correct,correct,,,True
+meeting,ميتينق,needs correction,needs correction,ميتنق,ميتنق,True
+meeting was really productive,ميتينق واز ريلي برودكتف,correct,correct,,,True
+meeting with my manager,ميتينق ويذ ماي مانجر,correct,correct,,,True
+movies,موفيز,correct,correct,,,True
+my friends,ماي فريندز,correct,correct,,,True
+my keys missing,ماي كيز ميسنق,correct,correct,,,True
+my schedule because it's getting too hectic,ماي سكيجول بيكوز إتس قتنق تو هكتك,correct,correct,,,True
+my weekend,ماي ويكند,correct,correct,,,True
+new shoes,نيو شوز,correct,correct,,,True
+next week,نكست ويك,correct,correct,,,True
+nice,نايس,correct,correct,,,True
+office,أوفيس,correct,correct,,,True
+on my computer,أون ماي كمبيوتر,correct,correct,,,True
+ourselves for the rain later,آورسلفز فور ذا رين ليتر,correct,correct,,,True
+parking,باركنق,correct,correct,,,True
+pm,بي إم,correct,correct,,,True
+presentation,بريزنتيشن,correct,correct,,,True
+productive,برودكتف,correct,correct,,,True
+project,بروجيكت,needs correction,needs correction,بروجكت,بروجكت,True
+really impressed with the project,ريلي إمبريست ويذ ذا بروجيكت,correct,needs correction,,ريلي إمبريسد وذ ذا بروجيكت,False
+really interesting,ريلي إنترستنق,correct,correct,,,True
+recommended that,ريكومندد ذات,correct,correct,,,True
+relax,ريلاكس,correct,correct,,,True
+restart,ريستارت,correct,correct,,,True
+right now,رايت ناو,correct,correct,,,True
+sale,سيل,correct,correct,,,True
+shopping,شوبنق,correct,correct,,,True
+shopping mall,شوبنق مول,correct,correct,,,True
+so,سو,correct,correct,,,True
+so beautiful and peaceful,سو بيوتفل أند بيسفل,correct,needs correction,,سو بيوتفل أند بيسفول ,False
+so hectic,سو هكتك,correct,correct,,,True
+so i decided to stay indoors,سو آي ديسايدد تو ستي إندورز,correct,correct,,,True
+so i decided to stay indoors and watch a movie,سو آي ديسايدد تو ستي إندورز أند واتش أ موفي,correct,correct,,,True
+so stressful,سو سترسفل,correct,correct,,,True
+so tiring,سو تايرنق,correct,correct,,,True
+some groceries and then,سم قروسريز أند ذن,correct,correct,,,True
+some new clothes,سم نيو كلوذز,correct,correct,,,True
+some new stuff,سم نيو ستف,correct,correct,,,True
+starbucks,ستاربكس,correct,correct,,,True
+steakhouse,ستيك هاوس,correct,correct,,,True
+super busy,سوبر بيزي,correct,correct,,,True
+task,تاسك,correct,correct,,,True
+tasks,تاسكس,correct,correct,,,True
+team,تيم,correct,correct,,,True
+tech issues,تك إيشوز,correct,correct,,,True
+the coffee shop,ذا كوفي شوب,correct,correct,,,True
+the mall,ذا مول,correct,correct,,,True
+the meeting was really productive,ذا ميتينق واز ريلي برودكتف,correct,correct,,,True
+the store,ذا ستور,correct,correct,,,True
+the store was out of stock,ذا ستور واز آوت أوف ستوك,correct,correct,,,True
+there,ذير,correct,correct,,,True
+this jacket,ذس جاكيت,correct,correct,,,True
+this kind of food,ذس كايند أوف فود,correct,correct,,,True
+this movie is really amazing,ذس موفي إز ريلي أميزنق,correct,correct,,,True
+ticket,تكت,needs correction,needs correction,تيكت,تيكت,True
+tired,تايرد,correct,correct,,,True
+to explore new places around the,تو إكسبلور نيو بليسز أراوند ذا,correct,correct,,,True
+to go to the beach,تو قو تو ذا بيتش,correct,correct,,,True
+to my friend,تو ماي فريند,correct,correct,,,True
+to spend time with my family,تو سبيند تايم ويذ ماي فاميلي,needs correction,needs correction,تو سبيند تايم وذ ماي فاميلي,تو سبيند تايم وذ ماي فاميلي,True
+to the mall,تو ذا مول,correct,correct,,,True
+to the mall with my friends,تو ذا مول ويذ ماي فريندز,needs correction,needs correction,تو ذا مول وذ ماي فريندز,تو ذا مول وذ ماي فريندز,True
+to the market,تو ذا ماركت,correct,correct,,,True
+to the new restaurant,تو ذا نيو ريستورانت,correct,correct,,,True
+to the supermarket,تو ذا سوبرماركت,correct,correct,,,True
+to the supermarket because we need,تو ذا سوبرماركت بيكوز وي نيد,correct,correct,,,True
+today,توداي,correct,correct,,,True
+today because,توداي بيكوز,correct,correct,,,True
+today because my car broke down,توداي بيكوز ماي كار بروك داون,correct,correct,,,True
+today but,توداي بت,correct,correct,,,True
+today so,توداي سو,correct,correct,,,True
+today so i can relax,توداي سو آي كان ريلاكس,correct,correct,,,True
+too friendly and welcoming,تو فريندلي أند ويلكمنق,correct,correct,,,True
+traffic,ترافيك,correct,correct,,,True
+traffic today,ترافيك توداي,correct,correct,,,True
+very hot,فيري هوت,correct,correct,,,True
+very supportive,فيري سبورتف,correct,correct,,,True
+visiting my friends,فيزتنق ماي فريندز,correct,correct,,,True
+wait for dinner,ويت فور دينر,correct,correct,,,True
+we're planning,وير بلاننق,correct,correct,,,True
+weekend,ويكند,correct,correct,,,True
+went to the market,وينت تو ذا ماركت,correct,correct,,,True
+when are you coming back,وين آر يو كمنق باك,correct,needs correction,,ون آر يو كمنق باك,False
+when i found a beautiful flower,وين آي فاوند أ بيوتفل فلاور,correct,needs correction,,ون اي فاوند بيوتفل فلاور,False
+wi-fi off,واي فاي أوف,correct,correct,,,True
+window,ويندو,correct,correct,,,True
+with my friends and,ويذ ماي فريندز أند,needs correction,needs correction,وذ ماي فريندز أند,وذ ماي فريندز أند,True
+with my friends tonight,ويذ ماي فريندز تونايت,needs correction,needs correction,وذ ماي فريندز تونايت,وذ ماي فريندز تونايت,True
+with the management team,ويذ ذا مانجمنت تيم,needs correction,needs correction,وذ ذا مانجمنت تيم,وذ ذا مانجمنت تيم,True
+work,وورك,correct,correct,,,True
+workout,وورك آوت,correct,correct,,,True
+yesterday,يسترداي,correct,correct,,,True
+yesterday about the project,يسترداي أباوت ذا بروجيكت,correct,correct,,,True
+you coming too,يو كمنق تو,correct,correct,,,True
+you know,يو نو,correct,correct,,,True

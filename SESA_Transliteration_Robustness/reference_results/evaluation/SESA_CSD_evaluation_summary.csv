@@ -1,0 +1,3 @@
+﻿Model,Original Accuracy (%),Translit Accuracy (%),Accuracy Drop (pp),Original Macro-F1 (%),Translit Macro-F1 (%),Macro-F1 Drop (pp),Prediction Flip Rate (%),Flipped Samples,Correct to Incorrect,Incorrect to Correct,Incorrect to Different Incorrect
+XLM_T,87.5,71.0,16.500000000000004,87.61573900009525,69.73461098623763,17.881128013857627,26.5,53,42,9,2
+CAMeLBERT_DA,50.5,50.5,0.0,52.64327795973366,47.629051620648255,5.014226339085404,28.000000000000004,56,22,22,12

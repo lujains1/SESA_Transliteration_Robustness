@@ -1,0 +1,12 @@
+{
+  "total_reviewed_spans": 202,
+  "agreements": 196,
+  "disagreements": 6,
+  "observed_agreement": 0.9702970297029703,
+  "percentage_agreement": 97.02970297029702,
+  "expected_agreement": 0.7901676306244485,
+  "cohens_kappa": 0.8584442887175894,
+  "accepted_as_generated": 171,
+  "corrected_spans": 31,
+  "corrected_span_occurrences": 45
+}

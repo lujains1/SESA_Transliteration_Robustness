@@ -1,0 +1,2 @@
+total_reviewed_spans,agreements,disagreements,observed_agreement,percentage_agreement,expected_agreement,cohens_kappa,accepted_as_generated,corrected_spans,corrected_span_occurrences
+202,196,6,0.9702970297029703,97.02970297029702,0.7901676306244485,0.8584442887175894,171,31,45

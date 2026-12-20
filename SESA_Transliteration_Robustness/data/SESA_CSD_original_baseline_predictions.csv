@@ -1,0 +1,201 @@
+﻿Data,Sentiment,XLM_T_pred,XLM_T_conf,CAMeLBERT_DA_pred,CAMeLBERT_DA_conf
+I can't believe إنه الجو صار حلو جدا اليوم !,Positive,positive,0.8675577044487,positive,0.7902569770812988
+I can't wait عشان أروح للسينما اليوم and watch the new movie اللي الكل بيتكلم عنه .,Neutral,positive,0.7451885938644409,positive,0.5612869262695312
+I went to the سوبر ماركت أمس and bought some groceries .,Neutral,neutral,0.5846240520477295,neutral,0.911250650882721
+"I’m so hungry , ودّي آكل burger من ذا المطعم الجديد .",Neutral,negative,0.707450807094574,neutral,0.6468256115913391
+Today كان عندي شغل كثير وبعد it was really exhausting .,Negative,negative,0.7573286890983582,positive,0.6822607517242432
+"Yesterday , رحت المول with my friends and شفت فيلم جديد .",Neutral,positive,0.5651143193244934,positive,0.6213648319244385
+"Yesterday , رحت للمول واشتريت some new clothes .",Neutral,neutral,0.5107792019844055,neutral,0.6481079459190369
+"You know لما رحت للسوق today , it was really crowded .",Negative,negative,0.6657512187957764,positive,0.5108774304389954
+الحين لازم أروح للبقالة because we need some groceries .,Neutral,neutral,0.6237185001373291,negative,0.5856447815895081
+الصراحة my weekend كان جداً ممتع !,Positive,positive,0.9128090143203736,positive,0.9836196303367616
+"المكان هذا so beautiful and peaceful , والناس هنا too friendly and welcoming .",Positive,positive,0.7946030497550964,neutral,0.7414519190788269
+النادي اليوم كان fun لدرجة ما توقعت .,Positive,positive,0.8288185000419617,positive,0.9466447234153748
+الويكند الجاي we're planning نروح للبحر .,Neutral,neutral,0.6059673428535461,neutral,0.6760361790657043
+الويكند هذا I plan to go to the beach مع أصحابي .,Neutral,neutral,0.6110885739326477,positive,0.5798612833023071
+اليوم I'm going to the mall عشان أشتري كم شغلة .,Neutral,neutral,0.6196379661560059,neutral,0.7984851598739624
+اليوم meeting was really productive والحمد لله .,Positive,positive,0.8782607913017273,positive,0.9312800168991088
+اليوم الجو جميل ، let's go to the park later .,Positive,positive,0.8270549774169922,positive,0.96555358171463
+اليوم الجو كان very hot لدرجة إني ما قدرت أطلع من البيت .,Negative,negative,0.6138336062431335,negative,0.7163981795310974
+اليوم الجو كان مره hot ، ما قدرت أتحمل .,Negative,positive,0.7003936767578125,negative,0.6122233867645264
+"اليوم الجو مره حار , so I decided to stay indoors and watch a movie .",Neutral,neutral,0.34888756275177,positive,0.6709215044975281
+اليوم الصباح كان الجو حار ، so I decided to stay indoors .,Neutral,neutral,0.4562439918518066,positive,0.7897626161575317
+اليوم الصبح I had the best coffee in town with my friends في الكافيه الجديد .,Positive,positive,0.7932748794555664,neutral,0.8716926574707031
+اليوم الميتينغ كان long and exhausting .,Negative,negative,0.8194206953048706,positive,0.4851736724376678
+اليوم أنا عندي a really busy schedule .,Neutral,negative,0.5642229318618774,neutral,0.7334757447242737
+اليوم آبديت شغلي على اللابتوب الجديد حقاي ، and it's super fast !,Positive,positive,0.8000578284263611,neutral,0.5687697529792786
+اليوم رايح أعمل jogging في ال corniche .,Neutral,neutral,0.665559709072113,positive,0.7415431141853333
+اليوم رحنا للمول وشترينا a new phone .,Neutral,positive,0.5053138732910156,negative,0.7113519310951233
+اليوم صحيت متأخر and then I rushed to work .,Negative,negative,0.7868017554283142,negative,0.5671753287315369
+اليوم عندي meeting مع ال team عشان نرتب ال project .,Neutral,neutral,0.6847890615463257,neutral,0.7518184185028076
+اليوم عندي meeting مع الفريق في ال office .,Neutral,neutral,0.8003603219985962,positive,0.7317531704902649
+اليوم عندي meeting مع المدير بعد الظهر ، فلازم أكون جاهز .,Neutral,neutral,0.6478844285011292,neutral,0.6880753040313721
+اليوم عندي presentation بخصوص المشروع الجديد .,Neutral,neutral,0.7442699074745178,neutral,0.9774081110954284
+"اليوم عندي شغل كثير , but I'll try to finish early .",Neutral,neutral,0.5937905311584473,positive,0.7522441744804382
+اليوم في المول ، شفت my friends وانبسطنا كثير .,Positive,positive,0.8985537886619568,positive,0.9617944955825806
+اليوم قضيت وقت رائع at the beach with my family .,Positive,positive,0.8847291469573975,positive,0.9793165326118468
+اليوم كان so hectic ، ما قدرت أسوي أي شي !,Negative,negative,0.8733426332473755,negative,0.8403571248054504
+اليوم كان جداً busy وما لحقت أسوي كل شيء .,Negative,negative,0.7510147094726562,negative,0.678913414478302
+اليوم كان عندي meeting مع الفريق وقررنا نبدأ ال project الأسبوع الجاي .,Neutral,neutral,0.5164226293563843,positive,0.8505693078041077
+اليوم كان فيه meeting في المكتب وكل شيء كان great !,Positive,positive,0.8499988317489624,neutral,0.4934732019901275
+"اليوم كان نفسي أروح للبحر , but I had too much work to finish .",Negative,negative,0.5023122429847717,positive,0.6764252185821533
+اليوم كانت meeting مرة productive .,Positive,positive,0.8064139485359192,positive,0.6960199475288391
+اليوم كانت المحاضرة interesting بس كان فيه شوية tech issues .,Neutral,neutral,0.4681207537651062,neutral,0.493130475282669
+اليوم كنت busy وما لحقت أخلص الشغل .,Negative,negative,0.5079448819160461,positive,0.404228925704956
+كان عندنا اجتماع اليوم with the management team والحمد لله everything went smoothly .,Positive,positive,0.7346383929252625,positive,0.9449448585510254
+اليوم كنت جداً busy وما قدرت أخلص كل ال tasks اللي عندي .,Negative,negative,0.807759165763855,positive,0.5060073137283325
+اليوم كنت في المكتب and I finished the project ahead of time .,Positive,positive,0.5912688374519348,neutral,0.6158633828163147
+اليوم كنت مشغول بشغلي ولكن at the end of the day everything worked out fine .,Positive,positive,0.5603853464126587,neutral,0.5915111899375916
+اليوم كنت مشغول جداً ، بعدين قررت أروح ال gym وأتمرن .,Neutral,neutral,0.4990094304084778,neutral,0.4783636033535003
+اليوم لازم نروح ال shopping mall لأن عندي شوية errands .,Neutral,neutral,0.6568285822868347,positive,0.5448119640350342
+"إذا رحت للرياض , make sure to visit the new cultural district .",Neutral,neutral,0.4497973918914795,positive,0.7139691710472107
+أبغى أروح to the new restaurant اللي فتح قريب من بيتي .,Neutral,neutral,0.5635983347892761,positive,0.55202716588974
+أتمنى انك enjoyed عطلتك في جدة !,Neutral,positive,0.6307570934295654,negative,0.8094620108604431
+"أكيد , after I finish my homework , راح أطلع مع الشباب .",Neutral,neutral,0.482031762599945,positive,0.8212003707885742
+أكيد ، I'll meet you بعد الصلاة .,Neutral,neutral,0.5115121006965637,positive,0.6321129202842712
+"أكيد ، I’ll finish the project by tomorrow , إن شاء الله .",Neutral,positive,0.6546779274940491,positive,0.9768109321594238
+أكيد ، أنا recommended that المطعم اللي رحنا له أمس .,Neutral,positive,0.555278480052948,positive,0.8784372210502625
+أكيد ، أنا حجزت فندق in Riyadh لثلاثة أيام .,Neutral,neutral,0.685130774974823,positive,0.8663625121116638
+أكيد ، خلينا نروح على mall بعد الشغل .,Neutral,neutral,0.6232773661613464,positive,0.8454688191413879
+أكيد ، خلينا نروح لل mall بعدين نرجع نكمل شغلنا .,Neutral,neutral,0.5381715297698975,positive,0.7336925268173218
+أكيد ، خلينا نروح لل mall بعدين نسوي shopping .,Neutral,neutral,0.6723895072937012,positive,0.5324763059616089
+أكيد ، خليني أستخدم اللابتوب علشان finish this project on time .,Neutral,neutral,0.4709552526473999,positive,0.859365701675415
+أكيد ، عندي اجتماع مهم after work .,Neutral,neutral,0.7295017242431641,positive,0.6755570769309998
+أكيد أنا حأنهي ال task ده اليوم .,Neutral,neutral,0.5182898044586182,positive,0.7947897911071777
+أكيد أنا رايح الويكند إن شاء الله جده . You coming too ?,Neutral,neutral,0.5178219079971313,positive,0.9691569805145264
+أكيد كانت رحلة amazing ما أنساها !,Positive,positive,0.8972551226615906,positive,0.9652667045593262
+أمس رحت للسوق and I found the best deal on electronics .,Positive,positive,0.8388948440551758,positive,0.496335506439209
+أمس رحت للسوق وجبت بعض gadgets جديدة .,Neutral,positive,0.6238001585006714,positive,0.6496284604072571
+أمس رحت للمول وشريت some new clothes .,Neutral,neutral,0.5043860077857971,neutral,0.4763732552528381
+أمس رحنا للبحر and we had a fantastic time .,Positive,positive,0.8968566656112671,neutral,0.5399534106254578
+أمس شفت فيلم جديد ، وكان honestly من أحلى الأفلام اللي شفتها .,Positive,positive,0.9357195496559144,positive,0.9926793575286864
+أمس كنا في المول ، وأخذنا break في ستاربكس .,Neutral,neutral,0.6363783478736877,positive,0.5580140948295593
+أمس كنت في mall وجبت قهوة من Starbucks .,Neutral,neutral,0.6823881268501282,positive,0.6434218287467957
+أمس كنت في the mall وساعدتني الموظفة هناك .,Neutral,positive,0.4966965615749359,positive,0.5753567814826965
+أمس كنت في المطعم and I ordered كبسة .,Neutral,neutral,0.6803556084632874,neutral,0.6587550640106201
+أمس كنت في المول وشفت a really nice dress !,Neutral,positive,0.8114123940467834,positive,0.6455307006835938
+أمس كنت في المول وشفت أخوي ، he was buying a new phone .,Neutral,neutral,0.6630479097366333,positive,0.8934811949729919
+أمس كنت في مول ال Kingdom Center واشتريت new shoes .,Neutral,neutral,0.5757344365119934,positive,0.5350493788719177
+أنا اليوم I have a lot of work بس ما أعرف كيف حخلصه .,Negative,neutral,0.5326092839241028,neutral,0.5960696339607239
+أنا اليوم I went to the store عشان أشتري بعض الأغراض للبيت .,Neutral,neutral,0.7111047506332397,positive,0.5153928399085999
+أنا اليوم went to the market عشان أشتري groceries وأرجع بسرعة .,Neutral,neutral,0.6422974467277527,positive,0.5446523427963257
+أنا اليوم رحت to the supermarket لأنه كان لازم أشتري بعض groceries .,Neutral,neutral,0.6965782046318054,positive,0.802941620349884
+أنا اليوم عندي meeting with my manager في المكتب .,Neutral,neutral,0.787133514881134,neutral,0.6872454881668091
+أنا اليوم عندي meeting الساعة ٣ ، فلا تنس تتواصل معي later .,Neutral,neutral,0.8278226256370544,neutral,0.961613655090332
+أنا اليوم عندي meeting مع أصدقائي في the coffee shop الساعة ستة .,Neutral,neutral,0.7506045699119568,neutral,0.6988489627838135
+أنا اليوم قررت أسوي workout في البيت .,Neutral,neutral,0.6035943627357483,positive,0.7689968347549438
+أنا اليوم كان عندي meeting مع الفريق والشغل كان ممتاز .,Positive,positive,0.7893529534339905,positive,0.9878920316696168
+أنا اليوم كنت بشتغل on my computer وخلصت الشغل بسرعة .,Positive,neutral,0.5357364416122437,positive,0.8009786009788513
+أنا اليوم مره tired ، ما نمت كويس البارحة .,Negative,negative,0.7276518940925598,negative,0.5253163576126099
+أنا اليوم مره tired وما عندي energy أسوي شي .,Negative,negative,0.827372670173645,negative,0.6671429872512817
+أنا اليوم مشغول كثير because I have to finish the project .,Negative,negative,0.4904127418994903,neutral,0.4604371190071106
+أنا اليوم هروح المول after I finish الشغل .,Neutral,neutral,0.6785190105438232,positive,0.7185292840003967
+أنا أحب to explore new places around the المدينة .,Positive,positive,0.5119670629501343,positive,0.9918580651283264
+أنا أحب to go to the beach كل عطلة نهاية الأسبوع .,Positive,positive,0.5106512308120728,positive,0.9812681078910828
+أنا أحب to spend time with my family في نهاية الأسبوع .,Positive,positive,0.6675640344619751,positive,0.9801335334777832
+أنا أحب visiting my friends في الرياض during winter .,Positive,positive,0.678144097328186,positive,0.9776806831359864
+أنا أحب أشوف movies في السينما .,Positive,positive,0.673608124256134,positive,0.989512026309967
+أنا أعتقد this movie is really amazing وما كنت أتوقع انه هيكون كذا .,Positive,positive,0.9071735739707948,positive,0.3638023436069488
+"أنا بروح السوق later , so خلي بالك .",Neutral,neutral,0.7094122767448425,positive,0.5455437898635864
+أنا بشتري this jacket لأنه مره حلو .,Positive,positive,0.8558580279350281,positive,0.9551256895065308
+أنا تعبان today so ما أقدر أطلع معاكم .,Negative,negative,0.8505465388298035,negative,0.8511892557144165
+أنا تعبان اليوم because I stayed up late studying .,Negative,negative,0.8843386173248291,negative,0.3902129828929901
+أنا حاس إنه today حيكون يوم مره busy !,Neutral,negative,0.7570360898971558,positive,0.9003575444221497
+أنا حجزت flight للسعودية بكرة .,Neutral,neutral,0.8083909153938293,neutral,0.5445613265037537
+أنا حكيت to my friend إننا بنروح mall اليوم .,Neutral,neutral,0.7334380149841309,neutral,0.5218515992164612
+أنا دايمًا أحب أروح لل malls في ال weekend .,Positive,positive,0.7458113431930542,positive,0.9288237690925598
+أنا رايح to the mall with my friends عشان نشتري some new stuff .,Neutral,neutral,0.5967504978179932,positive,0.658784806728363
+أنا رايح to the supermarket because we need شوية حاجات .,Neutral,neutral,0.6765507459640503,neutral,0.5096871256828308
+أنا رايح للسوبرماركت after work عشان أشتري groceries .,Neutral,neutral,0.7522916197776794,positive,0.8681107759475708
+أنا رايح للكافي عشان أعمل شوية work وأستمتع بالقهوة .,Positive,neutral,0.4905371963977813,positive,0.9470255970954896
+أنا رايح للمول because I need to buy some groceries for dinner اليوم .,Neutral,neutral,0.700445830821991,positive,0.6153585314750671
+أنا رايحة للسوق because I need to buy some groceries .,Neutral,neutral,0.7027105093002319,neutral,0.5375186800956726
+أنا رحت to the market و شتريت شوية groceries .,Neutral,neutral,0.632452130317688,neutral,0.4970152676105499
+أنا رحت لل mall واشتريت new shoes عشان كان فيه sale .,Neutral,neutral,0.5989207029342651,neutral,0.5807314515113831
+"أنا كنت in the mall , ولقيت a nice jacket .",Positive,positive,0.4446773529052734,neutral,0.5033770799636841
+أنا كنت بالزحمة today but الحمد لله I made it on time .,Positive,positive,0.4219741523265838,positive,0.8801551461219788
+أنا كنت بتكلم مع صديقي yesterday about the project .,Neutral,neutral,0.8087305426597595,positive,0.6116867065429688
+أنا كنت رحت to the market بس ما حصلت اللي أبغاه there .,Negative,neutral,0.5787821412086487,neutral,0.6087157726287842
+أنا كنت في the mall عشان أشتري new shoes .,Neutral,neutral,0.6277328729629517,positive,0.5164086222648621
+أنا كنت في المطعم and I really enjoyed the meal .,Positive,positive,0.785436749458313,positive,0.4909829795360565
+أنا ما أحب this kind of food لأنه it's too spicy for me .,Negative,negative,0.9077346920967102,positive,0.5998324155807495
+أنا ما أقدر أروح للدوام today because my car broke down .,Negative,negative,0.8450122475624084,negative,0.6718243956565857
+أنا ماراح أروح لل meeting بسبب ال traffic today .,Negative,negative,0.6412053108215332,negative,0.6928906440734863
+أنا مرّة excited لأنه عندي interview بكرة .,Positive,positive,0.8292635083198547,positive,0.4979844689369201
+"أنا مرة enjoy the weather today , بس لازم نحضر ourselves for the rain later .",Positive,positive,0.4475298523902893,positive,0.7652215957641602
+أنا مرة excited عشان الرحلة الجديدة بكرة الصباح .,Positive,positive,0.487025499343872,positive,0.695988118648529
+أنا مرة hungry ، مين يبغى steakhouse اليوم ؟,Neutral,negative,0.4703097343444824,neutral,0.8972964286804199
+أنا مرة hungry وما أقدر wait for dinner .,Negative,negative,0.8244169354438782,negative,0.702102541923523
+أنا مرة hungry وما عندي أي شيء في البيت .,Negative,negative,0.8120800852775574,negative,0.5507756471633911
+أنا مرة tired اليوم بعد ما خلصت شغلي .,Negative,neutral,0.5699865221977234,positive,0.7778282165527344
+أنا مرة tired علشان ما نمت كويس yesterday .,Negative,negative,0.7933508157730103,negative,0.4260666370391845
+"أنا مرة تعبان today , لازم أرتاح شوي .",Negative,negative,0.8501363396644592,negative,0.7277843356132507
+أنا مرة تعبانه today because ما نمت كويس last night .,Negative,negative,0.8906074166297913,negative,0.770042359828949
+أنا مره excited عشان الفعالية في الرياض بكرة .,Positive,positive,0.592978298664093,positive,0.6350593566894531
+أنا مره تعبان today because كنت بأشتغل كثير yesterday .,Negative,negative,0.8750320076942444,positive,0.5752214789390564
+أنا ناوي أطلع with my friends tonight .,Neutral,neutral,0.5004221200942993,positive,0.3518667221069336
+أنا مره تعبت ، I just need a break .,Neutral,negative,0.8499525785446167,negative,0.971158504486084
+أمس ما قدرت أنام because I was thinking about the presentation today.,Negative,negative,0.7359787821769714,neutral,0.3870360553264618
+أمس I went to the mall واشتريت some new clothes عشان العيد .,Neutral,positive,0.4991238713264465,neutral,0.571494460105896
+بصراحة ، the meeting was really productive اليوم .,Positive,positive,0.8776618838310242,positive,0.7971304655075073
+بصراحة ، أنا محتاج أغير my schedule because it's getting too hectic .,Negative,negative,0.753001868724823,neutral,0.5014819502830505
+تتوقعين نروح ال mall بعدين نرجع للبيت ؟,Neutral,neutral,0.7839441895484924,neutral,0.6907036304473877
+ترى I really enjoyed الرحلة اللي سويناها الأسبوع الماضي .,Positive,positive,0.8784650564193726,negative,0.714438259601593
+ترى next week عندنا meeting مع الفريق .,Neutral,neutral,0.7524098753929138,neutral,0.4964692890644073
+ترى ال traffic اليوم كان فظيع ، تأخرت على meeting بسببها .,Negative,negative,0.9203346967697144,negative,0.978076159954071
+جوّ الرياض هالأيام nice جداً !,Positive,positive,0.8287891149520874,neutral,0.5672473907470703
+حضرت الاجتماع وكان المدير really impressed with the project .,Positive,positive,0.8316156268119812,positive,0.5454124808311462
+"حلو هذا الفستان , it's really stylish !",Positive,positive,0.9081611037254332,positive,0.9923685193061828
+حياناً I feel overwhelmed مرّة .,Negative,negative,0.9067622423171996,neutral,0.8606497049331665
+خلصت الشغل and now I can relax .,Neutral,positive,0.6049513220787048,positive,0.8502274751663208
+خلصت الشغل وابغى relax شوي .,Neutral,neutral,0.5733808875083923,positive,0.5713849663734436
+خلصت شغلي today ، الحمد لله .,Positive,positive,0.7626858949661255,positive,0.9558447003364564
+خليّنا نروح المول بعدين نتعشى dinner .,Neutral,neutral,0.4679989516735077,positive,0.5105104446411133
+خلينا نروح to the mall عشان نبغى نشتري بعض الأشياء الجديدة .,Neutral,neutral,0.6412448287010193,positive,0.7795780301094055
+خلينا نروح لستاربكس عشان نشرب قهوة ونعمل شوية work .,Neutral,neutral,0.627821683883667,positive,0.4730730950832367
+خلينا نروح للمول بعدين نأخذ coffee .,Neutral,neutral,0.6492156982421875,negative,0.7464739084243774
+ذا الأسبوع كان so stressful ، ما نمت كويس .,Negative,negative,0.8892018795013428,negative,0.6431869268417358
+راح أروح المول later today بس ياليت ما يكون زحمة .,Neutral,neutral,0.5151516795158386,positive,0.7413445115089417
+رايح المول later عشان أشتري بعض الأشياء .,Neutral,neutral,0.6643421053886414,positive,0.497196614742279
+رجعت البيت ولقيت ال Wi-Fi off ، إيش السالفة ؟,Negative,negative,0.7737818956375122,negative,0.5686516761779785
+رح أروح للمول بعد الظهر because I need to get a new laptop .,Neutral,neutral,0.669849157333374,positive,0.5125694870948792
+رحت السوق بس ما لقيت parking قريب .,Negative,negative,0.5753699541091919,neutral,0.4418023526668548
+رحت للسوق yesterday عشان أشتري groceries الجديدة .,Neutral,neutral,0.6823132038116455,positive,0.766560971736908
+روحت the store عشان أشتري some groceries and then رجعت البيت .,Neutral,neutral,0.6796073317527771,positive,0.6302785873413086
+سويت كل واجباتي today so I can relax مساءً .,Positive,positive,0.7238643169403076,positive,0.7404316067695618
+"شفت الفيلم الجديد أمس , وكان it was amazing !",Positive,positive,0.911307454109192,neutral,0.4238767027854919
+شفت الفيلم بس honestly ما عجبني مره .,Negative,negative,0.551760196685791,negative,0.3857677578926086
+شكراً على ال help اللي قدمتوه في ال project .,Positive,positive,0.8638749718666077,positive,0.9406279921531676
+صار لي مشكلة مع ال laptop وأحتاج أسوي restart .,Neutral,negative,0.7291345000267029,negative,0.7658535242080688
+كالعادة ، I forgot my keys في البيت !,Negative,negative,0.8419457077980042,negative,0.5330501198768616
+"كان الجو today جدا حار , so قررنا نروح للبحر .",Neutral,neutral,0.4165493845939636,positive,0.5665969848632812
+كنت أبحث عن كتاب بس للأسف the store was out of stock .,Negative,negative,0.6924969553947449,neutral,0.6280725598335266
+كنت أتسوق في المول and I found an amazing deal on shoes .,Positive,positive,0.8706449270248413,positive,0.8217926621437073
+كنت أتمشى في الشارع وفجأة I bumped into an old friend from college .,Neutral,neutral,0.4672117233276367,positive,0.6224150657653809
+كنت أمشي في الحديقة when I found a beautiful flower .,Positive,positive,0.6015205979347229,neutral,0.5429477095603943
+كنت جالس في الكافيه and I suddenly realized I forgot my keys .,Negative,negative,0.7616342902183533,positive,0.559022068977356
+اليوم كنت بدرس في المكتب بس I got really distracted by a phone call .,Negative,negative,0.6941298842430115,positive,0.5894363522529602
+كنت في الرياض اليوم وكان الجو حار جداً ، but I still enjoyed my day .,Positive,positive,0.4699822962284088,positive,0.896248459815979
+لا تنسى تحجز ال ticket حق السفر بكرة .,Neutral,neutral,0.7014344334602356,neutral,0.7957847118377686
+لازم نروح للسوبرماركت اليوم because we're out of groceries .,Neutral,negative,0.4873376786708832,positive,0.3583374917507171
+لما رحت المول ، I found the perfect dress for the party .,Positive,positive,0.7343606352806091,neutral,0.5068299770355225
+لو سمحت ، ممكن تفتح ال window شوي عشان ال air يدخل ؟,Neutral,neutral,0.80122309923172,neutral,0.9208266139030457
+ليش ما نروح للمول ونشتري a new outfit ؟,Neutral,neutral,0.4814984798431396,neutral,0.8624447584152222
+ما أقدر أروح للدوام اليوم because I'm not feeling well .,Negative,negative,0.8540078401565552,negative,0.639645516872406
+ما تقدر تروح السوق اليوم because it's closed .,Neutral,negative,0.8250345587730408,neutral,0.8284408450126648
+ما رح أروح للمول اليوم لأن عندي meeting مهم .,Neutral,neutral,0.5287497639656067,neutral,0.8306053280830383
+ما عندي مشكلة نناقش هذا الموضوع later today .,Neutral,neutral,0.7456096410751343,neutral,0.8348985314369202
+ما عندي وقت right now بس ممكن نكمل بكرة ؟,Neutral,neutral,0.6420718431472778,neutral,0.6749958395957947
+مشتاق لك والله ! When are you coming back ?,Positive,positive,0.638853132724762,positive,0.8913359642028809
+ممكن نتقابل بكره at 5 PM ؟,Neutral,neutral,0.8501503467559814,neutral,0.9465539455413818
+وافقت على العرض لأنه really interesting وما قدرت أرفض .,Positive,positive,0.6939246654510498,neutral,0.5624496936798096
+والله yesterday كنت تعبان مرة وما قدرت أشتغل .,Negative,negative,0.870394229888916,negative,0.5295050740242004
+والله ال weekend كان مرة زحمة في الرياض !,Negative,negative,0.8807713389396667,positive,0.5712616443634033
+والله الجو اليوم جميل ، let's go to the park after lunch .,Positive,positive,0.8538419008255005,positive,0.9709708094596864
+والله السوق اليوم كان crowded مرة .,Negative,negative,0.8788651823997498,positive,0.9728990197181702
+والله اليوم كان so tiring ما قدرت أسوي أي شي .,Negative,negative,0.898414134979248,negative,0.692639946937561
+والله اليوم كان super busy وما لحقت أسوي شي !,Negative,negative,0.7969073057174683,negative,0.8836538195610046
+وصلت البيت ولقيت my keys missing !,Negative,negative,0.7867627739906311,positive,0.5549359321594238
+يا جماعة ، let’s meet up at the café بالليل .,Neutral,neutral,0.5650941729545593,neutral,0.5490390658378601
+يا جماعة ، وين تبغون تروحون بعد ال concert ؟,Neutral,neutral,0.8681272864341736,neutral,0.9595852494239808
+يعني بصراحة كانوا very supportive في المشروع الجديد .,Positive,positive,0.8322892189025879,positive,0.6502938270568848

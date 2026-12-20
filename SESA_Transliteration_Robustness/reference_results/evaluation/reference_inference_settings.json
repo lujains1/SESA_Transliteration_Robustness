@@ -1,0 +1,33 @@
+{
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "device": "cuda",
+  "batch_size": 32,
+  "max_length": 512,
+  "preprocessing": "identity",
+  "models": {
+    "XLM_T": {
+      "checkpoint": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+      "revision": null,
+      "id2label": {
+        "0": "negative",
+        "1": "neutral",
+        "2": "positive"
+      },
+      "baseline_confidence_max_abs_diff": 1.1102230246251565e-16,
+      "baseline_confidence_mean_abs_diff": 5.828670879282072e-18
+    },
+    "CAMeLBERT_DA": {
+      "checkpoint": "CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment",
+      "revision": null,
+      "id2label": {
+        "0": "positive",
+        "1": "negative",
+        "2": "neutral"
+      },
+      "baseline_confidence_max_abs_diff": 1.1102230246251565e-16,
+      "baseline_confidence_mean_abs_diff": 1.1934897514720433e-17
+    }
+  },
+  "source": "Recorded settings from the saved inference configuration"
+}

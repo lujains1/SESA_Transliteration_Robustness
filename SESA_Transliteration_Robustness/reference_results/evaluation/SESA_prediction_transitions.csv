@@ -1,0 +1,11 @@
+﻿Model,Transition,Count,Percent
+XLM_T,Correct to Incorrect,42,21.0
+XLM_T,Incorrect to Correct,9,4.5
+XLM_T,Incorrect to Different Incorrect,2,1.0
+XLM_T,Unchanged Correct,133,66.5
+XLM_T,Unchanged Incorrect,14,7.0
+CAMeLBERT_DA,Correct to Incorrect,22,11.0
+CAMeLBERT_DA,Incorrect to Correct,22,11.0
+CAMeLBERT_DA,Incorrect to Different Incorrect,12,6.0
+CAMeLBERT_DA,Unchanged Correct,79,39.5
+CAMeLBERT_DA,Unchanged Incorrect,65,32.5

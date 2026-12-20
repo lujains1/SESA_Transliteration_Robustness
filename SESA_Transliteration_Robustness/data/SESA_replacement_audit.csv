@@ -1,0 +1,262 @@
+﻿sample_id,span_number,start_char,end_char,english_span,normalized_span,approved_form
+1,1,0,15,I can't believe,i can't believe,آي كانت بليف
+2,1,0,12,I can't wait,i can't wait,آي كانت ويت
+2,2,37,60,and watch the new movie,and watch the new movie,أند واتش ذا نيو موفي
+3,1,0,13,I went to the,i went to the,آي وينت تو ذا
+3,2,29,54,and bought some groceries,and bought some groceries,أند بوت سم قروسريز
+4,1,0,13,I’m so hungry,i’m so hungry,آيم سو هنقري
+4,2,25,31,burger,burger,برقر
+5,1,0,5,Today,today,توداي
+5,2,29,53,it was really exhausting,it was really exhausting,إت واز ريلي إقزوستنق
+6,1,0,9,Yesterday,yesterday,يسترداي
+6,2,22,41,with my friends and,with my friends and,وذ ماي فريندز أند
+7,1,0,9,Yesterday,yesterday,يسترداي
+7,2,30,46,some new clothes,some new clothes,سم نيو كلوذز
+8,1,0,8,You know,you know,يو نو
+8,2,23,28,today,today,توداي
+8,3,31,52,it was really crowded,it was really crowded,إت واز ريلي كراودد
+9,1,24,54,because we need some groceries,because we need some groceries,بيكوز وي نيد سم قروسريز
+10,1,8,18,my weekend,my weekend,ماي ويكند
+11,1,11,36,so beautiful and peaceful,so beautiful and peaceful,سو بيوتفل أند بيسفول
+11,2,50,76,too friendly and welcoming,too friendly and welcoming,تو فريندلي أند ويلكمنق
+12,1,17,20,fun,fun,فن
+13,1,14,28,we're planning,we're planning,وير بلاننق
+14,1,12,37,I plan to go to the beach,i plan to go to the beach,آي بلان تو قو تو ذا بيتش
+15,1,6,27,I'm going to the mall,i'm going to the mall,آيم قوينق تو ذا مول
+16,1,6,35,meeting was really productive,meeting was really productive,ميتنق واز ريلي برودكتف
+17,1,18,44,let's go to the park later,let's go to the park later,لتس قو تو ذا بارك ليتر
+18,1,15,23,very hot,very hot,فيري هوت
+19,1,19,22,hot,hot,هوت
+20,1,21,67,so I decided to stay indoors and watch a movie,so i decided to stay indoors and watch a movie,سو آي ديسايدد تو ستي إندورز أند واتش أ موفي
+21,1,28,56,so I decided to stay indoors,so i decided to stay indoors,سو آي ديسايدد تو ستي إندورز
+22,1,12,57,I had the best coffee in town with my friends,i had the best coffee in town with my friends,آي هاد ذا بيست كوفي إن تاون وذ ماي فريندز
+23,1,19,38,long and exhausting,long and exhausting,لونق أند إقزوستنق
+24,1,15,37,a really busy schedule,a really busy schedule,أ ريلي بيزي سكجول
+25,1,44,63,and it's super fast,and it's super fast,أند إتس سوبر فاست
+26,1,16,23,jogging,jogging,جوقنق
+26,2,30,38,corniche,corniche,كورنيش
+27,1,25,36,a new phone,a new phone,أ نيو فون
+28,1,17,42,and then I rushed to work,and then i rushed to work,أند ذن آي راشد تو وورك
+29,1,11,18,meeting,meeting,ميتنق
+29,2,25,29,team,team,تيم
+29,3,43,50,project,project,بروجكت
+30,1,11,18,meeting,meeting,ميتنق
+30,2,35,41,office,office,أوفيس
+31,1,11,18,meeting,meeting,ميتنق
+32,1,11,23,presentation,presentation,بريزنتيشن
+33,1,22,50,but I'll try to finish early,but i'll try to finish early,بت آيل تراي تو فينش إيرلي
+34,1,21,31,my friends,my friends,ماي فريندز
+35,1,20,47,at the beach with my family,at the beach with my family,آت ذا بيتش وذ ماي فاميلي
+36,1,10,19,so hectic,so hectic,سو هكتك
+37,1,15,19,busy,busy,بيزي
+38,1,15,22,meeting,meeting,ميتنق
+38,2,48,55,project,project,بروجكت
+39,1,14,21,meeting,meeting,ميتنق
+39,2,44,49,great,great,قريت
+40,1,28,61,but I had too much work to finish,but i had too much work to finish,بت آي هاد تو ماتش وورك تو فينش
+41,1,11,18,meeting,meeting,ميتنق
+41,2,23,33,productive,productive,برودكتف
+42,1,20,31,interesting,interesting,إنترستنق
+42,2,48,59,tech issues,tech issues,تك إيشوز
+43,1,10,14,busy,busy,بيزي
+44,1,23,47,with the management team,with the management team,وذ ذا مانجمنت تيم
+44,2,59,83,everything went smoothly,everything went smoothly,إفريثنق وينت سموذلي
+45,1,15,19,busy,busy,بيزي
+45,2,40,45,tasks,tasks,تاسكس
+46,1,20,60,and I finished the project ahead of time,and i finished the project ahead of time,أند آي فينيشد ذا بروجكت أهيد أوف تايم
+47,1,27,75,at the end of the day everything worked out fine,at the end of the day everything worked out fine,آت ذي إند أوف ذا داي إفريثنق ووركد آوت فاين
+48,1,42,45,gym,gym,جيم
+49,1,19,32,shopping mall,shopping mall,شوبنق مول
+49,2,47,54,errands,errands,إيرندز
+50,1,17,61,make sure to visit the new cultural district,make sure to visit the new cultural district,ميك شور تو فيزت ذا نيو كالتشرال ديستركت
+51,1,10,31,to the new restaurant,to the new restaurant,تو ذا نيو ريستورانت
+52,1,10,17,enjoyed,enjoyed,إنجويد
+53,1,7,33,after I finish my homework,after i finish my homework,آفتر آي فينش ماي هوموورك
+54,1,7,20,I'll meet you,i'll meet you,آيل ميت يو
+55,1,7,42,I’ll finish the project by tomorrow,i’ll finish the project by tomorrow,آيل فينش ذا بروجكت باي تومورو
+56,1,11,27,recommended that,recommended that,ريكومندد ذات
+57,1,21,30,in Riyadh,in riyadh,إن رياض
+58,1,22,26,mall,mall,مول
+59,1,21,25,mall,mall,مول
+60,1,21,25,mall,mall,مول
+60,2,37,45,shopping,shopping,شوبنق
+61,1,35,62,finish this project on time,finish this project on time,فينش ذس بروجكت أون تايم
+62,1,23,33,after work,after work,آفتر وورك
+63,1,18,22,task,task,تاسك
+64,1,40,54,You coming too,you coming too,يو كمنق تو
+65,1,15,22,amazing,amazing,أميزنق
+66,1,14,54,and I found the best deal on electronics,and i found the best deal on electronics,أند آي فاوند ذا بيست ديل أون إلكترونكس
+67,1,23,30,gadgets,gadgets,قادجتس
+68,1,20,36,some new clothes,some new clothes,سم نيو كلوذز
+69,1,15,42,and we had a fantastic time,and we had a fantastic time,أند وي هاد أ فانتاستك تايم
+70,1,25,33,honestly,honestly,أونستلي
+71,1,26,31,break,break,بريك
+72,1,11,15,mall,mall,مول
+72,2,29,38,Starbucks,starbucks,ستاربكس
+73,1,11,19,the mall,the mall,ذا مول
+74,1,18,31,and I ordered,and i ordered,أند آي أوردرد
+75,1,22,41,a really nice dress,a really nice dress,أ ريلي نايس دريس
+76,1,29,54,he was buying a new phone,he was buying a new phone,هي واز باينق أ نيو فون
+77,1,18,32,Kingdom Center,kingdom center,كينقدوم سنتر
+77,2,41,50,new shoes,new shoes,نيو شوز
+78,1,10,30,I have a lot of work,i have a lot of work,آي هاف أ لوت أوف وورك
+79,1,10,29,I went to the store,i went to the store,آي وينت تو ذا ستور
+80,1,10,28,went to the market,went to the market,وينت تو ذا ماركت
+80,2,40,49,groceries,groceries,قروسريز
+81,1,14,32,to the supermarket,to the supermarket,تو ذا سوبرماركت
+81,2,57,66,groceries,groceries,قروسريز
+82,1,15,38,meeting with my manager,meeting with my manager,ميتنق وذ ماي مانجر
+83,1,15,22,meeting,meeting,ميتنق
+83,2,53,58,later,later,ليتر
+84,1,15,22,meeting,meeting,ميتنق
+84,2,37,52,the coffee shop,the coffee shop,ذا كوفي شوب
+85,1,20,27,workout,workout,وورك آوت
+86,1,19,26,meeting,meeting,ميتنق
+87,1,20,34,on my computer,on my computer,أون ماي كمبيوتر
+88,1,14,19,tired,tired,تايرد
+89,1,14,19,tired,tired,تايرد
+89,2,29,35,energy,energy,إنرجي
+90,1,21,57,because I have to finish the project,because i have to finish the project,بيكوز آي هاف تو فينش ذا بروجكت
+91,1,21,35,after I finish,after i finish,آفتر آي فينش
+92,1,8,40,to explore new places around the,to explore new places around the,تو إكسبلور نيو بليسز أراوند ذا
+93,1,8,26,to go to the beach,to go to the beach,تو قو تو ذا بيتش
+94,1,8,36,to spend time with my family,to spend time with my family,تو سبيند تايم وذ ماي فاميلي
+95,1,8,27,visiting my friends,visiting my friends,فيزتنق ماي فريندز
+95,2,38,51,during winter,during winter,ديورينق وينتر
+96,1,13,19,movies,movies,موفيز
+97,1,10,38,this movie is really amazing,this movie is really amazing,ذس موفي إز ريلي أميزنق
+98,1,15,20,later,later,ليتر
+98,2,23,25,so,so,سو
+99,1,10,21,this jacket,this jacket,ذس جاكيت
+100,1,10,18,today so,today so,توداي سو
+101,1,16,49,because I stayed up late studying,because i stayed up late studying,بيكوز آي ستيد أب ليت ستدينق
+102,1,12,17,today,today,توداي
+102,2,32,36,busy,busy,بيزي
+103,1,9,15,flight,flight,فلايت
+104,1,9,21,to my friend,to my friend,تو ماي فريند
+104,2,33,37,mall,mall,مول
+105,1,23,28,malls,malls,مولز
+105,2,35,42,weekend,weekend,ويكند
+106,1,9,36,to the mall with my friends,to the mall with my friends,تو ذا مول وذ ماي فريندز
+106,2,48,62,some new stuff,some new stuff,سم نيو ستف
+107,1,9,43,to the supermarket because we need,to the supermarket because we need,تو ذا سوبرماركت بيكوز وي نيد
+108,1,21,31,after work,after work,آفتر وورك
+108,2,43,52,groceries,groceries,قروسريز
+109,1,31,35,work,work,وورك
+110,1,15,62,because I need to buy some groceries for dinner,because i need to buy some groceries for dinner,بيكوز آي نيد تو باي سم قروسريز فور دينر
+111,1,16,52,because I need to buy some groceries,because i need to buy some groceries,بيكوز آي نيد تو باي سم قروسريز
+112,1,8,21,to the market,to the market,تو ذا ماركت
+112,2,35,44,groceries,groceries,قروسريز
+113,1,11,15,mall,mall,مول
+113,2,24,33,new shoes,new shoes,نيو شوز
+113,3,47,51,sale,sale,سيل
+114,1,8,19,in the mall,in the mall,إن ذا مول
+114,2,28,41,a nice jacket,a nice jacket,أ نايس جاكيت
+115,1,16,25,today but,today but,توداي بت
+115,2,36,53,I made it on time,i made it on time,آي ميد إت أون تايم
+116,1,23,50,yesterday about the project,yesterday about the project,يسترداي أباوت ذا بروجكت
+117,1,12,25,to the market,to the market,تو ذا ماركت
+117,2,48,53,there,there,ذير
+118,1,11,19,the mall,the mall,ذا مول
+118,2,31,40,new shoes,new shoes,نيو شوز
+119,1,18,47,and I really enjoyed the meal,and i really enjoyed the meal,أند آي ريلي إنجويد ذا ميل
+120,1,11,28,this kind of food,this kind of food,ذس كايند أوف فود
+120,2,34,55,it's too spicy for me,it's too spicy for me,إتس تو سبايسي فور مي
+121,1,24,55,today because my car broke down,today because my car broke down,توداي بيكوز ماي كار بروك داون
+122,1,18,25,meeting,meeting,ميتنق
+122,2,34,47,traffic today,traffic today,ترافيك توداي
+123,1,9,16,excited,excited,إكسايتد
+123,2,27,36,interview,interview,إنترفيو
+124,1,8,31,enjoy the weather today,enjoy the weather today,إنجوي ذا ويذر توداي
+124,2,47,75,ourselves for the rain later,ourselves for the rain later,آورسلفز فور ذا رين ليتر
+125,1,8,15,excited,excited,إكسايتد
+126,1,8,14,hungry,hungry,هنقري
+126,2,26,36,steakhouse,steakhouse,ستيك هاوس
+127,1,8,14,hungry,hungry,هنقري
+127,2,24,39,wait for dinner,wait for dinner,ويت فور دينر
+128,1,8,14,hungry,hungry,هنقري
+129,1,8,13,tired,tired,تايرد
+130,1,8,13,tired,tired,تايرد
+130,2,32,41,yesterday,yesterday,يسترداي
+131,1,14,19,today,today,توداي
+132,1,15,28,today because,today because,توداي بيكوز
+132,2,41,51,last night,last night,لاست نايت
+133,1,8,15,excited,excited,إكسايتد
+134,1,14,27,today because,today because,توداي بيكوز
+134,2,44,53,yesterday,yesterday,يسترداي
+135,1,14,37,with my friends tonight,with my friends tonight,وذ ماي فريندز تونايت
+136,1,15,34,I just need a break,i just need a break,آي جست نيد أ بريك
+137,1,17,68,because I was thinking about the presentation today,because i was thinking about the presentation today,بيكوز آي واز ثنكنق أباوت ذا بريزنتيشن توداي
+138,1,4,22,I went to the mall,i went to the mall,آي وينت تو ذا مول
+138,2,31,47,some new clothes,some new clothes,سم نيو كلوذز
+139,1,9,42,the meeting was really productive,the meeting was really productive,ذا ميتنق واز ريلي برودكتف
+140,1,24,67,my schedule because it's getting too hectic,my schedule because it's getting too hectic,ماي سكجول بيكوز إتس قتنق تو هكتك
+141,1,16,20,mall,mall,مول
+142,1,4,20,I really enjoyed,i really enjoyed,آي ريلي إنجويد
+143,1,4,13,next week,next week,نكست ويك
+143,2,20,27,meeting,meeting,ميتنق
+144,1,7,14,traffic,traffic,ترافيك
+144,2,42,49,meeting,meeting,ميتنق
+145,1,19,23,nice,nice,نايس
+146,1,26,59,really impressed with the project,really impressed with the project,ريلي إمبريسد وذ ذا بروجكت
+147,1,18,37,it's really stylish,it's really stylish,إتس ريلي ستايلش
+148,1,7,25,I feel overwhelmed,i feel overwhelmed,آي فيل أوفرويلمد
+149,1,11,30,and now I can relax,and now i can relax,أند ناو آي كان ريلاكس
+150,1,17,22,relax,relax,ريلاكس
+151,1,10,15,today,today,توداي
+152,1,30,36,dinner,dinner,دينر
+153,1,11,22,to the mall,to the mall,تو ذا مول
+154,1,46,50,work,work,وورك
+155,1,28,34,coffee,coffee,كوفي
+156,1,15,27,so stressful,so stressful,سو سترسفل
+157,1,15,26,later today,later today,ليتر توداي
+158,1,11,16,later,later,ليتر
+159,1,20,29,Wi-Fi off,wi-fi off,واي فاي أوف
+160,1,24,58,because I need to get a new laptop,because i need to get a new laptop,بيكوز آي نيد تو قيت أ نيو لابتوب
+161,1,21,28,parking,parking,باركنق
+162,1,10,19,yesterday,yesterday,يسترداي
+162,2,31,40,groceries,groceries,قروسريز
+163,1,5,14,the store,the store,ذا ستور
+163,2,26,49,some groceries and then,some groceries and then,سم قروسريز أند ذن
+164,1,16,36,today so I can relax,today so i can relax,توداي سو آي كان ريلاكس
+165,1,29,43,it was amazing,it was amazing,إت واز أميزنق
+166,1,14,22,honestly,honestly,أونستلي
+167,1,13,17,help,help,هيلب
+167,2,36,43,project,project,بروجكت
+168,1,19,25,laptop,laptop,لابتوب
+168,2,38,45,restart,restart,ريستارت
+169,1,10,26,I forgot my keys,i forgot my keys,آي فورقات ماي كيز
+170,1,9,14,today,today,توداي
+170,2,25,27,so,so,سو
+171,1,26,52,the store was out of stock,the store was out of stock,ذا ستور واز آوت أوف ستوك
+172,1,19,55,and I found an amazing deal on shoes,and i found an amazing deal on shoes,أند آي فاوند أن أميزنق ديل أون شوز
+173,1,26,66,I bumped into an old friend from college,i bumped into an old friend from college,آي بامبت إنتو أن أولد فريند فروم كولج
+174,1,20,51,when I found a beautiful flower,when i found a beautiful flower,ون آي فاوند أ بيوتفل فلاور
+175,1,20,60,and I suddenly realized I forgot my keys,and i suddenly realized i forgot my keys,أند آي سدنلي ريلايزد آي فورقات ماي كيز
+176,1,28,67,I got really distracted by a phone call,i got really distracted by a phone call,آي قوت ريلي دستراكتد باي أ فون كول
+177,1,41,67,but I still enjoyed my day,but i still enjoyed my day,بت آي ستل إنجويد ماي داي
+178,1,16,22,ticket,ticket,تيكت
+179,1,28,58,because we're out of groceries,because we're out of groceries,بيكوز وير آوت أوف قروسريز
+180,1,16,55,I found the perfect dress for the party,i found the perfect dress for the party,آي فاوند ذا بيرفكت دريس فور ذا بارتي
+181,1,23,29,window,window,ويندو
+181,2,42,45,air,air,إير
+182,1,25,37,a new outfit,a new outfit,أ نيو آوتفت
+183,1,26,54,because I'm not feeling well,because i'm not feeling well,بيكوز آيم نوت فيلنق ويل
+184,1,25,44,because it's closed,because it's closed,بيكوز إتس كلوزد
+185,1,32,39,meeting,meeting,ميتنق
+186,1,32,43,later today,later today,ليتر توداي
+187,1,12,21,right now,right now,رايت ناو
+188,1,17,41,When are you coming back,when are you coming back,ون آر يو كمنق باك
+189,1,17,19,at,at,آت
+189,2,22,24,PM,pm,بي إم
+190,1,21,39,really interesting,really interesting,ريلي إنترستنق
+191,1,6,15,yesterday,yesterday,يسترداي
+192,1,9,16,weekend,weekend,ويكند
+193,1,24,56,let's go to the park after lunch,let's go to the park after lunch,لتس قو تو ذا بارك آفتر لانش
+194,1,22,29,crowded,crowded,كراودد
+195,1,16,25,so tiring,so tiring,سو تايرنق
+196,1,16,26,super busy,super busy,سوبر بيزي
+197,1,17,32,my keys missing,my keys missing,ماي كيز ميسنق
+198,1,11,36,let’s meet up at the café,let’s meet up at the café,لتس ميت أب آت ذا كافيه
+199,1,35,42,concert,concert,كونسرت
+200,1,18,33,very supportive,very supportive,فيري سبورتف
